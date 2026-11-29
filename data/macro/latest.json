@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-28T23:10:52.361616+09:00",
+  "collected_at": "2026-11-29T23:10:54.386795+09:00",
   "source": "datacenter.hankyung.com",
   "categories": {
     "major-indices": {
@@ -149,23 +149,23 @@
         {
           "name": "미국 국채 10년",
           "symbol": "US10YY",
-          "close": "4.85",
-          "chg": "0.06",
-          "chg_pct": "-1.22%"
+          "close": "4.94",
+          "chg": "0.09",
+          "chg_pct": "+1.86%"
         },
         {
           "name": "미국 국채 2년",
           "symbol": "US2YY",
-          "close": "4.61",
-          "chg": "0.02",
-          "chg_pct": "-0.43%"
+          "close": "4.69",
+          "chg": "0.08",
+          "chg_pct": "+1.74%"
         },
         {
           "name": "미국 국채 30년",
           "symbol": "US30YY",
-          "close": "5.24",
-          "chg": "0.06",
-          "chg_pct": "-1.13%"
+          "close": "5.33",
+          "chg": "0.09",
+          "chg_pct": "+1.72%"
         },
         {
           "name": "일본 국채 10년",
