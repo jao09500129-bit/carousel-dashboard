@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-11-30 13:23 KST",
+  "as_of": "2026-11-30 15:02 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
     "https://datacenter.hankyung.com/"
   ],
-  "headline": "젠슨황 극찬하는 트럼프…\"애국자이자, 양키스의 베이브루스\"",
+  "headline": "AI로 부 쌓은 앤트로픽 창업자들…보유 지분 80% 기부 약속",
   "us_market_snapshot": [],
   "themes": [
     {
-      "title": "젠슨황 극찬하는 트럼프…\"애국자이자, 양키스의 베이브루스\"",
+      "title": "AI로 부 쌓은 앤트로픽 창업자들…보유 지분 80% 기부 약속",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026113077517"
+      "url": "https://www.hankyung.com/article/202611308140i"
     },
     {
       "title": "촉매 없었던 반등, 기술주 할인 쇼핑?…진짜 승부는 다음 주 [김현석의 월스트리트나우]",
@@ -19,14 +19,14 @@
       "url": "https://www.hankyung.com/article/202611285802i"
     },
     {
-      "title": "드보드 온도파이낸스 CEO \"토큰화, 금융자산 유통 방식 바꿀 것\"",
+      "title": "JP모간, 뉴욕 한복판에 초부유층 전용 클럽 만든다…260억원 투입",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026112972961"
+      "url": "https://www.hankyung.com/article/202611307990i"
     },
     {
-      "title": "젠슨 황 복귀하자마자…'불륜 상대' 둘러싼 새 의혹에 '발칵'",
+      "title": "젠슨황 극찬하는 트럼프…\"애국자이자, 양키스의 베이브루스\"",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026112857767"
+      "url": "https://www.hankyung.com/article/2026113077517"
     }
   ],
   "today_kr_focus": [],
@@ -42,16 +42,16 @@
       },
       {
         "axis": "환율 민감 회전축",
-        "view": "USDKRW -0.32% (원화 강세). 내수주 / 외국인 수급 우호 가능 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
+        "view": "USDKRW -0.54% (원화 강세). 내수주 / 외국인 수급 우호 가능 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
         "confidence": "낮음 — 단기 변동성 큼",
         "trigger_metric": "USDKRW",
-        "trigger_value": "-0.32%"
+        "trigger_value": "-0.54%"
       }
     ],
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-11-30T13:23:11.292921+09:00",
+    "collected_at": "2026-11-30T15:02:19.372554+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -114,9 +114,9 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,329.13",
-            "chg": "4.25",
-            "chg_pct": "-0.32%"
+            "close": "1,326.14",
+            "chg": "7.24",
+            "chg_pct": "-0.54%"
           },
           {
             "name": "유로",
@@ -128,16 +128,16 @@
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "833.54",
-            "chg": "2.16",
-            "chg_pct": "-0.26%"
+            "close": "831.36",
+            "chg": "4.34",
+            "chg_pct": "-0.52%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "199.42",
-            "chg": "0.65",
-            "chg_pct": "-0.32%"
+            "close": "198.96",
+            "chg": "1.11",
+            "chg_pct": "-0.55%"
           }
         ]
       },
