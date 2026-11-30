@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-11-29T23:10:54.386795+09:00",
+  "computed_at": "2026-11-30T09:33:13.488497+09:00",
   "score": 26,
   "label": "FEAR",
   "label_kr": "불안",
@@ -12,7 +12,7 @@
     "rotation_velocity": 30
   },
   "raw": {
-    "vol_sum": 20.38,
+    "vol_sum": 20.81,
     "n_divergence": 0,
     "n_signals": 0,
     "target_up": 0,

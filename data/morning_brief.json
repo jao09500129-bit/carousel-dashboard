@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-11-29 23:11 KST",
+  "as_of": "2026-11-30 09:33 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
     "https://datacenter.hankyung.com/"
   ],
-  "headline": "AI 투자 우려 속 기술주 반등…나스닥 2.3% 상승 [뉴욕증시]",
+  "headline": "젠슨황 극찬하는 트럼프…\"애국자이자, 양키스의 베이브루스\"",
   "us_market_snapshot": [],
   "themes": [
     {
-      "title": "AI 투자 우려 속 기술주 반등…나스닥 2.3% 상승 [뉴욕증시]",
+      "title": "젠슨황 극찬하는 트럼프…\"애국자이자, 양키스의 베이브루스\"",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026112857597"
+      "url": "https://www.hankyung.com/article/2026113077517"
     },
     {
       "title": "촉매 없었던 반등, 기술주 할인 쇼핑?…진짜 승부는 다음 주 [김현석의 월스트리트나우]",
@@ -19,9 +19,9 @@
       "url": "https://www.hankyung.com/article/202611285802i"
     },
     {
-      "title": "2018년 말보다 더 나쁘다?...안심하기 힘든 월가의 낙관[월가 백브리핑]",
+      "title": "드보드 온도파이낸스 CEO \"토큰화, 금융자산 유통 방식 바꿀 것\"",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202611285731i"
+      "url": "https://www.hankyung.com/article/2026112972961"
     },
     {
       "title": "젠슨 황 복귀하자마자…'불륜 상대' 둘러싼 새 의혹에 '발칵'",
@@ -39,12 +39,19 @@
         "confidence": "중 — 백테스트 미검증",
         "trigger_metric": "미국 10년 yield",
         "trigger_value": "+9.0bp"
+      },
+      {
+        "axis": "환율 민감 회전축",
+        "view": "USDKRW +0.35% (원화 약세). 수출주(반도체·자동차) 마진 호조 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
+        "confidence": "낮음 — 단기 변동성 큼",
+        "trigger_metric": "USDKRW",
+        "trigger_value": "+0.35%"
       }
     ],
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-11-29T23:10:54.386795+09:00",
+    "collected_at": "2026-11-30T09:33:13.488497+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -107,30 +114,30 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,333.38",
-            "chg": "2.40",
-            "chg_pct": "-0.18%"
+            "close": "1,338.11",
+            "chg": "4.73",
+            "chg_pct": "+0.35%"
           },
           {
             "name": "유로",
             "symbol": "EURKRW",
-            "close": "1,458.22",
-            "chg": "4.61",
-            "chg_pct": "-0.32%"
+            "close": "1,452.16",
+            "chg": "6.06",
+            "chg_pct": "-0.42%"
           },
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "835.70",
-            "chg": "1.71",
-            "chg_pct": "-0.20%"
+            "close": "837.91",
+            "chg": "2.21",
+            "chg_pct": "+0.26%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "200.07",
-            "chg": "0.35",
-            "chg_pct": "-0.17%"
+            "close": "200.61",
+            "chg": "0.54",
+            "chg_pct": "+0.27%"
           }
         ]
       },
