@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30 09:33 KST",
+  "as_of": "2026-11-30 11:02 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
@@ -42,16 +42,16 @@
       },
       {
         "axis": "환율 민감 회전축",
-        "view": "USDKRW +0.35% (원화 약세). 수출주(반도체·자동차) 마진 호조 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
+        "view": "USDKRW +0.41% (원화 약세). 수출주(반도체·자동차) 마진 호조 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
         "confidence": "낮음 — 단기 변동성 큼",
         "trigger_metric": "USDKRW",
-        "trigger_value": "+0.35%"
+        "trigger_value": "+0.41%"
       }
     ],
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-11-30T09:33:13.488497+09:00",
+    "collected_at": "2026-11-30T11:02:19.208332+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -114,9 +114,9 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,338.11",
-            "chg": "4.73",
-            "chg_pct": "+0.35%"
+            "close": "1,338.86",
+            "chg": "5.48",
+            "chg_pct": "+0.41%"
           },
           {
             "name": "유로",
@@ -128,16 +128,16 @@
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "837.91",
-            "chg": "2.21",
-            "chg_pct": "+0.26%"
+            "close": "839.62",
+            "chg": "3.92",
+            "chg_pct": "+0.47%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "200.61",
-            "chg": "0.54",
-            "chg_pct": "+0.27%"
+            "close": "200.94",
+            "chg": "0.87",
+            "chg_pct": "+0.43%"
           }
         ]
       },
@@ -222,9 +222,9 @@
           {
             "name": "일본 국채 10년",
             "symbol": "JP10YY",
-            "close": "2.70",
+            "close": "2.71",
             "chg": "0.01",
-            "chg_pct": "-0.33%"
+            "chg_pct": "+0.18%"
           }
         ]
       }
