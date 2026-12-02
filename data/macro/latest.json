@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-01T23:10:54.155407+09:00",
+  "collected_at": "2026-12-02T09:33:12.049302+09:00",
   "source": "datacenter.hankyung.com",
   "categories": {
     "major-indices": {
@@ -8,23 +8,23 @@
         {
           "name": "나스닥",
           "symbol": "NASDAQ",
-          "close": "24,479.21",
-          "chg": "349.71",
-          "chg_pct": "+1.45%"
+          "close": "24,800.05",
+          "chg": "320.84",
+          "chg_pct": "+1.31%"
         },
         {
           "name": "다우존스",
           "symbol": "DJIA",
-          "close": "50,823.73",
-          "chg": "48.79",
-          "chg_pct": "+0.10%"
+          "close": "50,935.33",
+          "chg": "111.60",
+          "chg_pct": "+0.22%"
         },
         {
           "name": "S&P 500",
           "symbol": "SP500",
-          "close": "7,344.73",
-          "chg": "47.24",
-          "chg_pct": "+0.65%"
+          "close": "7,404.20",
+          "chg": "59.47",
+          "chg_pct": "+0.81%"
         },
         {
           "name": "NIKKEI 225",
@@ -43,9 +43,9 @@
         {
           "name": "독일",
           "symbol": "DAX",
-          "close": "25,373.68",
-          "chg": "67.56",
-          "chg_pct": "-0.27%"
+          "close": "25,558.80",
+          "chg": "185.12",
+          "chg_pct": "+0.73%"
         },
         {
           "name": "홍콩",
@@ -62,30 +62,30 @@
         {
           "name": "미국",
           "symbol": "USDKRW",
-          "close": "1,327.51",
-          "chg": "0.70",
-          "chg_pct": "-0.05%"
+          "close": "1,326.74",
+          "chg": "0.36",
+          "chg_pct": "-0.03%"
         },
         {
           "name": "유로",
           "symbol": "EURKRW",
-          "close": "1,446.25",
-          "chg": "0.31",
-          "chg_pct": "+0.02%"
+          "close": "1,440.28",
+          "chg": "4.83",
+          "chg_pct": "-0.33%"
         },
         {
           "name": "일본",
           "symbol": "JPYKRW",
-          "close": "829.98",
-          "chg": "2.17",
-          "chg_pct": "-0.26%"
+          "close": "825.53",
+          "chg": "4.65",
+          "chg_pct": "-0.56%"
         },
         {
           "name": "중국",
           "symbol": "CNYKRW",
-          "close": "199.19",
-          "chg": "0.09",
-          "chg_pct": "-0.05%"
+          "close": "199.15",
+          "chg": "0.07",
+          "chg_pct": "-0.04%"
         }
       ]
     },
@@ -95,9 +95,9 @@
         {
           "name": "두바이유 현물",
           "symbol": "DUBAIF",
-          "close": "88.10",
-          "chg": "0.90",
-          "chg_pct": "-1.01%"
+          "close": "85.41",
+          "chg": "2.69",
+          "chg_pct": "-3.05%"
         },
         {
           "name": "니켈",
