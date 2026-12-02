@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-02 23:15 KST",
+  "as_of": "2026-12-03 03:22 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
     "https://datacenter.hankyung.com/"
   ],
-  "headline": "블랙록, 7주 만에 美주식 다시 '비중확대'…AI 도입 주목",
+  "headline": "젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상[박신영의 개장전 요것만]",
   "us_market_snapshot": [],
   "themes": [
     {
-      "title": "블랙록, 7주 만에 美주식 다시 '비중확대'…AI 도입 주목",
+      "title": "젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상[박신영의 개장전 요것만]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026120248197"
+      "url": "https://www.hankyung.com/article/202612025894i"
     },
     {
       "title": "\"12월에는 오른다\" 계속되는 AI 랠리…버리가 공매도 한 10개는? [김현석의 월스트리트나우]",
@@ -44,7 +44,7 @@
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-02T23:14:50.722523+09:00",
+    "collected_at": "2026-12-03T03:21:48.942216+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -107,30 +107,30 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,328.49",
-            "chg": "1.39",
-            "chg_pct": "+0.10%"
+            "close": "1,325.57",
+            "chg": "0.10",
+            "chg_pct": "-0.01%"
           },
           {
             "name": "유로",
             "symbol": "EURKRW",
-            "close": "1,440.71",
-            "chg": "4.40",
-            "chg_pct": "-0.30%"
+            "close": "1,437.74",
+            "chg": "1.89",
+            "chg_pct": "-0.13%"
           },
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "823.56",
-            "chg": "6.62",
-            "chg_pct": "-0.80%"
+            "close": "824.14",
+            "chg": "0.88",
+            "chg_pct": "+0.11%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "199.23",
-            "chg": "0.01",
-            "chg_pct": "+0.01%"
+            "close": "198.93",
+            "chg": "0.10",
+            "chg_pct": "+0.05%"
           }
         ]
       },
