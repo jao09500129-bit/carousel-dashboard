@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-02 15:02 KST",
+  "as_of": "2026-12-02 16:01 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
     "https://datacenter.hankyung.com/"
   ],
-  "headline": "60년간 누적 수익률 610만%…'오마하의 현인' 워런 버핏 별세[박신영의 플러스 라이브]",
+  "headline": "블랙록, 7주 만에 美주식 다시 '비중확대'…AI 도입 주목",
   "us_market_snapshot": [],
   "themes": [
     {
-      "title": "60년간 누적 수익률 610만%…'오마하의 현인' 워런 버핏 별세[박신영의 플러스 라이브]",
+      "title": "블랙록, 7주 만에 美주식 다시 '비중확대'…AI 도입 주목",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612024149i"
+      "url": "https://www.hankyung.com/article/2026120248197"
     },
     {
       "title": "\"12월에는 오른다\" 계속되는 AI 랠리…버리가 공매도 한 10개는? [김현석의 월스트리트나우]",
@@ -19,9 +19,9 @@
       "url": "https://www.hankyung.com/article/202612023185i"
     },
     {
-      "title": "AI 해킹 사고 급증…해커도 업무 과부하?[박신영의 월가 아나토미]",
+      "title": "11세에 주식 시작한 워런 버핏…96세에 '투자의 전설'로 잠들다",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612023671i"
+      "url": "https://www.hankyung.com/article/2026120236106"
     },
     {
       "title": "\"친절에도 복리가 붙는다\"…'투자 전설'의 마지막 서한 [워런 버핏 별세]",
@@ -44,7 +44,7 @@
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-02T15:02:21.665327+09:00",
+    "collected_at": "2026-12-02T16:00:52.527208+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -107,30 +107,30 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,325.66",
-            "chg": "1.44",
-            "chg_pct": "-0.11%"
+            "close": "1,327.48",
+            "chg": "0.38",
+            "chg_pct": "+0.03%"
           },
           {
             "name": "유로",
             "symbol": "EURKRW",
-            "close": "1,439.07",
-            "chg": "6.04",
-            "chg_pct": "-0.42%"
+            "close": "1,442.51",
+            "chg": "2.60",
+            "chg_pct": "-0.18%"
           },
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "824.74",
-            "chg": "5.44",
-            "chg_pct": "-0.66%"
+            "close": "825.26",
+            "chg": "4.92",
+            "chg_pct": "-0.59%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "198.85",
-            "chg": "0.37",
-            "chg_pct": "-0.19%"
+            "close": "199.19",
+            "chg": "0.03",
+            "chg_pct": "-0.02%"
           }
         ]
       },
