@@ -1,32 +1,32 @@
 {
-  "as_of": "2026-12-03 03:22 KST",
+  "as_of": "2026-12-03 09:33 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
     "https://datacenter.hankyung.com/"
   ],
-  "headline": "젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상[박신영의 개장전 요것만]",
+  "headline": "AI株 약세에 혼조…다우 7거래일째 상승 [뉴욕증시 브리핑]",
   "us_market_snapshot": [],
   "themes": [
     {
-      "title": "젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상[박신영의 개장전 요것만]",
+      "title": "AI株 약세에 혼조…다우 7거래일째 상승 [뉴욕증시 브리핑]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612025894i"
+      "url": "https://www.hankyung.com/article/2026120360226"
     },
     {
-      "title": "\"12월에는 오른다\" 계속되는 AI 랠리…버리가 공매도 한 10개는? [김현석의 월스트리트나우]",
+      "title": "이번 조정 예상한 비관론자 \"7500 넘으면 항복\" [김현석의 월스트리트나우]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612023185i"
+      "url": "https://www.hankyung.com/article/202612036145i"
     },
     {
-      "title": "11세에 주식 시작한 워런 버핏…96세에 '투자의 전설'로 잠들다",
+      "title": "'워런 버핏' 없는 '버크셔 해서웨이' 투자해도 괜찮을까? 월가 기각 집중 분석 [ 글로벌 IB리포트 ]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026120236106"
+      "url": "https://www.hankyung.com/article/2026120360215"
     },
     {
-      "title": "\"친절에도 복리가 붙는다\"…'투자 전설'의 마지막 서한 [워런 버핏 별세]",
+      "title": "8년 만에 최악의 11월 보낸 비트코인… 한 달 만에 465조 원 증발 [글로벌 머니플로우]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612023430i"
+      "url": "https://www.hankyung.com/article/2026120360275"
     }
   ],
   "today_kr_focus": [],
@@ -44,7 +44,7 @@
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-03T03:21:48.942216+09:00",
+    "collected_at": "2026-12-03T09:33:26.224221+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -53,23 +53,23 @@
           {
             "name": "나스닥",
             "symbol": "NASDAQ",
-            "close": "24,800.05",
-            "chg": "320.84",
-            "chg_pct": "+1.31%"
+            "close": "24,689.01",
+            "chg": "111.04",
+            "chg_pct": "-0.45%"
           },
           {
             "name": "다우존스",
             "symbol": "DJIA",
-            "close": "50,935.33",
-            "chg": "111.60",
-            "chg_pct": "+0.22%"
+            "close": "51,257.32",
+            "chg": "321.99",
+            "chg_pct": "+0.63%"
           },
           {
             "name": "S&P 500",
             "symbol": "SP500",
-            "close": "7,404.20",
-            "chg": "59.47",
-            "chg_pct": "+0.81%"
+            "close": "7,401.26",
+            "chg": "2.94",
+            "chg_pct": "-0.04%"
           },
           {
             "name": "NIKKEI 225",
@@ -88,9 +88,9 @@
           {
             "name": "독일",
             "symbol": "DAX",
-            "close": "25,558.80",
-            "chg": "185.12",
-            "chg_pct": "+0.73%"
+            "close": "25,801.24",
+            "chg": "242.44",
+            "chg_pct": "+0.95%"
           },
           {
             "name": "홍콩",
@@ -107,9 +107,9 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,325.57",
-            "chg": "0.10",
-            "chg_pct": "-0.01%"
+            "close": "1,323.70",
+            "chg": "1.97",
+            "chg_pct": "-0.15%"
           },
           {
             "name": "유로",
@@ -121,16 +121,16 @@
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "824.14",
-            "chg": "0.88",
-            "chg_pct": "+0.11%"
+            "close": "823.02",
+            "chg": "0.24",
+            "chg_pct": "-0.03%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "198.93",
-            "chg": "0.10",
-            "chg_pct": "+0.05%"
+            "close": "198.68",
+            "chg": "0.15",
+            "chg_pct": "-0.08%"
           }
         ]
       },
@@ -140,9 +140,9 @@
           {
             "name": "두바이유 현물",
             "symbol": "DUBAIF",
-            "close": "85.41",
-            "chg": "2.69",
-            "chg_pct": "-3.05%"
+            "close": "89.60",
+            "chg": "4.19",
+            "chg_pct": "+4.91%"
           },
           {
             "name": "니켈",
