@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-03 16:01 KST",
+  "as_of": "2026-12-03 23:11 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
     "https://datacenter.hankyung.com/"
   ],
-  "headline": "AI株 약세에 혼조…다우 7거래일째 상승 [뉴욕증시 브리핑]",
+  "headline": "\"숨길 게 없다!\" 큰소리치더니…엔비디아 의혹 증언 '비공개' [이상은의 워싱턴나우]",
   "us_market_snapshot": [],
   "themes": [
     {
-      "title": "AI株 약세에 혼조…다우 7거래일째 상승 [뉴욕증시 브리핑]",
+      "title": "\"숨길 게 없다!\" 큰소리치더니…엔비디아 의혹 증언 '비공개' [이상은의 워싱턴나우]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026120360226"
+      "url": "https://www.hankyung.com/article/202612038130i"
     },
     {
       "title": "이번 조정 예상한 비관론자 \"7500 넘으면 항복\" [김현석의 월스트리트나우]",
@@ -19,14 +19,14 @@
       "url": "https://www.hankyung.com/article/202612036145i"
     },
     {
-      "title": "'워런 버핏' 없는 '버크셔 해서웨이' 투자해도 괜찮을까? 월가 기각 집중 분석 [ 글로벌 IB리포트 ]",
+      "title": "아마존 \"차세대 AI칩, 삼전닉스와 HBM4·HBM4E 협력\"",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026120360215"
+      "url": "https://www.hankyung.com/article/202612037664i"
     },
     {
-      "title": "8년 만에 최악의 11월 보낸 비트코인… 한 달 만에 465조 원 증발 [글로벌 머니플로우]",
+      "title": "앤트로픽 다음 IPO 대어는 누구…339곳 줄 세워보니",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026120360275"
+      "url": "https://www.hankyung.com/article/202612037607i"
     }
   ],
   "today_kr_focus": [],
@@ -44,7 +44,7 @@
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-03T16:01:03.594622+09:00",
+    "collected_at": "2026-12-03T23:10:59.512608+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -74,16 +74,16 @@
           {
             "name": "NIKKEI 225",
             "symbol": "NIKKEI",
-            "close": "60,632.73",
-            "chg": "276.88",
-            "chg_pct": "+0.46%"
+            "close": "61,609.90",
+            "chg": "977.17",
+            "chg_pct": "+1.61%"
           },
           {
             "name": "대만",
             "symbol": "WEIGHT",
-            "close": "41,252.01",
-            "chg": "288.03",
-            "chg_pct": "-0.69%"
+            "close": "42,043.09",
+            "chg": "791.08",
+            "chg_pct": "+1.92%"
           },
           {
             "name": "독일",
@@ -95,9 +95,9 @@
           {
             "name": "홍콩",
             "symbol": "HANGSE",
-            "close": "22,663.35",
-            "chg": "137.54",
-            "chg_pct": "-0.60%"
+            "close": "22,536.62",
+            "chg": "126.73",
+            "chg_pct": "-0.56%"
           }
         ]
       },
@@ -107,30 +107,30 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,323.10",
-            "chg": "2.57",
-            "chg_pct": "-0.19%"
+            "close": "1,322.03",
+            "chg": "3.64",
+            "chg_pct": "-0.27%"
           },
           {
             "name": "유로",
             "symbol": "EURKRW",
-            "close": "1,431.62",
-            "chg": "8.01",
-            "chg_pct": "-0.56%"
+            "close": "1,429.85",
+            "chg": "9.78",
+            "chg_pct": "-0.68%"
           },
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "821.78",
-            "chg": "1.48",
-            "chg_pct": "-0.18%"
+            "close": "823.63",
+            "chg": "0.37",
+            "chg_pct": "+0.04%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "198.59",
-            "chg": "0.24",
-            "chg_pct": "-0.12%"
+            "close": "198.40",
+            "chg": "0.43",
+            "chg_pct": "-0.22%"
           }
         ]
       },
@@ -182,14 +182,14 @@
             "symbol": "KR10Y",
             "close": "3.96",
             "chg": "0.03",
-            "chg_pct": "+0.79%"
+            "chg_pct": "+0.66%"
           },
           {
             "name": "국고3년",
             "symbol": "KR3Y",
             "close": "3.77",
             "chg": "0.03",
-            "chg_pct": "+0.86%"
+            "chg_pct": "+0.72%"
           },
           {
             "name": "미국 국채 10년",
