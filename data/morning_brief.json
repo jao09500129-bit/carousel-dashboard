@@ -1,32 +1,32 @@
 {
-  "as_of": "2026-12-04 07:12 KST",
+  "as_of": "2026-12-04 09:34 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
     "https://datacenter.hankyung.com/"
   ],
-  "headline": "\"메모리 공급난 2028년까지 간다\"…사스포칼립소 비껴간 스노우플레이크[박신영의 개장전 요것만]",
+  "headline": "AI 암호 해독 우려 속 혼조 마감…SK하닉 ADR 6.88%↑ [뉴욕증시 브리핑]",
   "us_market_snapshot": [],
   "themes": [
     {
-      "title": "\"메모리 공급난 2028년까지 간다\"…사스포칼립소 비껴간 스노우플레이크[박신영의 개장전 요것만]",
+      "title": "AI 암호 해독 우려 속 혼조 마감…SK하닉 ADR 6.88%↑ [뉴욕증시 브리핑]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612048544i"
+      "url": "https://www.hankyung.com/article/2026120486686"
     },
     {
-      "title": "이번 조정 예상한 비관론자 \"7500 넘으면 항복\" [김현석의 월스트리트나우]",
+      "title": "암호체계 뒤흔든 AI… 골드만 \"팔게 더 없다\" vs JPM \"랠리 아닌 바운스\" [김현석의 월스트리트나우]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612036145i"
+      "url": "https://www.hankyung.com/article/202612048771i"
     },
     {
-      "title": "아마존 \"차세대 AI칩, 삼전닉스와 HBM4·HBM4E 협력\"",
+      "title": "젠슨 황 \"앨리스 황과 올해 초까지 성관계…사랑하지 않았다\"",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612037664i"
+      "url": "https://www.hankyung.com/article/2026120486197"
     },
     {
-      "title": "앤트로픽 다음 IPO 대어는 누구…339곳 줄 세워보니",
+      "title": "반도체의 귀환, 비트코인은 추락…진땀 뺀 젠슨 황 [오늘 아침 당신이 알아야 할 7가지]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612037607i"
+      "url": "https://www.hankyung.com/article/202612048694i"
     }
   ],
   "today_kr_focus": [],
@@ -34,17 +34,17 @@
     "regime": "혼조 — 명확한 방향성 부족 (가설)",
     "axes": [
       {
-        "axis": "관찰 대기",
-        "view": "주요 매크로 지표 모두 임계치 이하. 큰 변동 없음 — 회전축 신호 약함. 기존 포지션 유지·관찰.",
-        "confidence": "낮음 — 신호 부재",
-        "trigger_metric": "",
-        "trigger_value": ""
+        "axis": "환율 민감 회전축",
+        "view": "USDKRW -0.37% (원화 강세). 내수주 / 외국인 수급 우호 가능 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
+        "confidence": "낮음 — 단기 변동성 큼",
+        "trigger_metric": "USDKRW",
+        "trigger_value": "-0.37%"
       }
     ],
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-04T07:11:50.688798+09:00",
+    "collected_at": "2026-12-04T09:34:25.390509+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -107,9 +107,9 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,317.31",
-            "chg": "2.85",
-            "chg_pct": "-0.22%"
+            "close": "1,315.29",
+            "chg": "4.87",
+            "chg_pct": "-0.37%"
           },
           {
             "name": "유로",
@@ -121,16 +121,16 @@
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "818.96",
-            "chg": "2.72",
-            "chg_pct": "-0.33%"
+            "close": "817.33",
+            "chg": "4.35",
+            "chg_pct": "-0.53%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "197.77",
-            "chg": "0.41",
-            "chg_pct": "-0.21%"
+            "close": "197.44",
+            "chg": "0.74",
+            "chg_pct": "-0.37%"
           }
         ]
       },
@@ -140,9 +140,9 @@
           {
             "name": "두바이유 현물",
             "symbol": "DUBAIF",
-            "close": "89.60",
-            "chg": "4.19",
-            "chg_pct": "+4.91%"
+            "close": "87.92",
+            "chg": "1.68",
+            "chg_pct": "-1.87%"
           },
           {
             "name": "니켈",
