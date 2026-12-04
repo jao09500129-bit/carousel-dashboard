@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-04 09:34 KST",
+  "as_of": "2026-12-04 11:02 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
     "https://datacenter.hankyung.com/"
   ],
-  "headline": "AI 암호 해독 우려 속 혼조 마감…SK하닉 ADR 6.88%↑ [뉴욕증시 브리핑]",
+  "headline": "“AI 인프라에서 ‘돈 버는 곳’으로”…2027년 주도주 대해부 [빈난새의 빈틈없이 마켓]",
   "us_market_snapshot": [],
   "themes": [
     {
-      "title": "AI 암호 해독 우려 속 혼조 마감…SK하닉 ADR 6.88%↑ [뉴욕증시 브리핑]",
+      "title": "“AI 인프라에서 ‘돈 버는 곳’으로”…2027년 주도주 대해부 [빈난새의 빈틈없이 마켓]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026120486686"
+      "url": "https://www.hankyung.com/article/202612049187i"
     },
     {
       "title": "암호체계 뒤흔든 AI… 골드만 \"팔게 더 없다\" vs JPM \"랠리 아닌 바운스\" [김현석의 월스트리트나우]",
@@ -19,14 +19,14 @@
       "url": "https://www.hankyung.com/article/202612048771i"
     },
     {
-      "title": "젠슨 황 \"앨리스 황과 올해 초까지 성관계…사랑하지 않았다\"",
+      "title": "AI 주가 부활할까 ; 지난 200년의 교훈 [김현석의 퀵브리프]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026120486197"
+      "url": "https://www.hankyung.com/article/202612048907i"
     },
     {
-      "title": "반도체의 귀환, 비트코인은 추락…진땀 뺀 젠슨 황 [오늘 아침 당신이 알아야 할 7가지]",
+      "title": "메타도 제친 앤트로픽, 21일 나스닥100 편입 확정",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612048694i"
+      "url": "https://www.hankyung.com/article/202612049396i"
     }
   ],
   "today_kr_focus": [],
@@ -34,17 +34,17 @@
     "regime": "혼조 — 명확한 방향성 부족 (가설)",
     "axes": [
       {
-        "axis": "환율 민감 회전축",
-        "view": "USDKRW -0.37% (원화 강세). 내수주 / 외국인 수급 우호 가능 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
-        "confidence": "낮음 — 단기 변동성 큼",
-        "trigger_metric": "USDKRW",
-        "trigger_value": "-0.37%"
+        "axis": "관찰 대기",
+        "view": "주요 매크로 지표 모두 임계치 이하. 큰 변동 없음 — 회전축 신호 약함. 기존 포지션 유지·관찰.",
+        "confidence": "낮음 — 신호 부재",
+        "trigger_metric": "",
+        "trigger_value": ""
       }
     ],
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-04T09:34:25.390509+09:00",
+    "collected_at": "2026-12-04T11:02:24.928553+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -107,30 +107,30 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,315.29",
-            "chg": "4.87",
-            "chg_pct": "-0.37%"
+            "close": "1,316.90",
+            "chg": "3.26",
+            "chg_pct": "-0.25%"
           },
           {
             "name": "유로",
             "symbol": "EURKRW",
-            "close": "1,427.29",
-            "chg": "0.61",
+            "close": "1,427.21",
+            "chg": "0.53",
             "chg_pct": "+0.04%"
           },
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "817.33",
-            "chg": "4.35",
+            "close": "817.29",
+            "chg": "4.39",
             "chg_pct": "-0.53%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "197.44",
-            "chg": "0.74",
-            "chg_pct": "-0.37%"
+            "close": "197.72",
+            "chg": "0.46",
+            "chg_pct": "-0.23%"
           }
         ]
       },
@@ -147,30 +147,30 @@
           {
             "name": "니켈",
             "symbol": "LMENIC",
-            "close": "15,650.00",
-            "chg": "380.00",
-            "chg_pct": "-2.37%"
+            "close": "15,625.00",
+            "chg": "25.00",
+            "chg_pct": "-0.16%"
           },
           {
             "name": "알루미늄 H/G 캐시",
             "symbol": "LMEALC",
-            "close": "2,961.00",
-            "chg": "56.00",
-            "chg_pct": "+1.93%"
+            "close": "2,910.50",
+            "chg": "50.50",
+            "chg_pct": "-1.71%"
           },
           {
             "name": "전기동",
             "symbol": "LMECOC",
-            "close": "12,296.50",
-            "chg": "4.50",
-            "chg_pct": "+0.04%"
+            "close": "12,276.50",
+            "chg": "20.00",
+            "chg_pct": "-0.16%"
           },
           {
             "name": "전기동 3M",
             "symbol": "LMECOF",
-            "close": "12,330.00",
-            "chg": "20.00",
-            "chg_pct": "+0.16%"
+            "close": "12,322.00",
+            "chg": "8.00",
+            "chg_pct": "-0.06%"
           }
         ]
       },
@@ -215,9 +215,9 @@
           {
             "name": "일본 국채 10년",
             "symbol": "JP10YY",
-            "close": "2.78",
-            "chg": "0.06",
-            "chg_pct": "+2.17%"
+            "close": "2.81",
+            "chg": "0.03",
+            "chg_pct": "+0.97%"
           }
         ]
       }
