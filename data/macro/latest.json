@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-04T23:10:53.667154+09:00",
+  "collected_at": "2026-12-05T23:10:55.569356+09:00",
   "source": "datacenter.hankyung.com",
   "categories": {
     "major-indices": {
@@ -8,23 +8,23 @@
         {
           "name": "나스닥",
           "symbol": "NASDAQ",
-          "close": "24,773.02",
-          "chg": "84.01",
-          "chg_pct": "+0.34%"
+          "close": "24,186.78",
+          "chg": "586.24",
+          "chg_pct": "-2.37%"
         },
         {
           "name": "다우존스",
           "symbol": "DJIA",
-          "close": "51,156.87",
-          "chg": "100.45",
-          "chg_pct": "-0.20%"
+          "close": "50,760.79",
+          "chg": "396.08",
+          "chg_pct": "-0.77%"
         },
         {
           "name": "S&P 500",
           "symbol": "SP500",
-          "close": "7,405.98",
-          "chg": "4.72",
-          "chg_pct": "+0.06%"
+          "close": "7,297.07",
+          "chg": "108.91",
+          "chg_pct": "-1.47%"
         },
         {
           "name": "NIKKEI 225",
@@ -43,9 +43,9 @@
         {
           "name": "독일",
           "symbol": "DAX",
-          "close": "25,812.68",
-          "chg": "11.44",
-          "chg_pct": "+0.04%"
+          "close": "25,917.05",
+          "chg": "104.37",
+          "chg_pct": "+0.40%"
         },
         {
           "name": "홍콩",
@@ -62,30 +62,30 @@
         {
           "name": "미국",
           "symbol": "USDKRW",
-          "close": "1,316.57",
-          "chg": "3.59",
-          "chg_pct": "-0.27%"
+          "close": "1,317.52",
+          "chg": "0.16",
+          "chg_pct": "+0.01%"
         },
         {
           "name": "유로",
           "symbol": "EURKRW",
-          "close": "1,426.57",
-          "chg": "0.11",
-          "chg_pct": "-0.01%"
+          "close": "1,426.99",
+          "chg": "0.51",
+          "chg_pct": "-0.04%"
         },
         {
           "name": "일본",
           "symbol": "JPYKRW",
-          "close": "820.40",
-          "chg": "1.28",
-          "chg_pct": "-0.16%"
+          "close": "819.46",
+          "chg": "0.77",
+          "chg_pct": "-0.09%"
         },
         {
           "name": "중국",
           "symbol": "CNYKRW",
-          "close": "197.75",
-          "chg": "0.43",
-          "chg_pct": "-0.22%"
+          "close": "197.50",
+          "chg": "0.26",
+          "chg_pct": "-0.13%"
         }
       ]
     },
@@ -95,37 +95,37 @@
         {
           "name": "두바이유 현물",
           "symbol": "DUBAIF",
-          "close": "87.92",
-          "chg": "1.68",
-          "chg_pct": "-1.87%"
+          "close": "84.61",
+          "chg": "3.31",
+          "chg_pct": "-3.76%"
         },
         {
           "name": "니켈",
           "symbol": "LMENIC",
-          "close": "15,625.00",
-          "chg": "25.00",
-          "chg_pct": "-0.16%"
+          "close": "15,430.00",
+          "chg": "195.00",
+          "chg_pct": "-1.25%"
         },
         {
           "name": "알루미늄 H/G 캐시",
           "symbol": "LMEALC",
-          "close": "2,910.50",
-          "chg": "50.50",
-          "chg_pct": "-1.71%"
+          "close": "2,997.50",
+          "chg": "87.00",
+          "chg_pct": "+2.99%"
         },
         {
           "name": "전기동",
           "symbol": "LMECOC",
-          "close": "12,276.50",
-          "chg": "20.00",
-          "chg_pct": "-0.16%"
+          "close": "12,106.50",
+          "chg": "170.00",
+          "chg_pct": "-1.38%"
         },
         {
           "name": "전기동 3M",
           "symbol": "LMECOF",
-          "close": "12,322.00",
-          "chg": "8.00",
-          "chg_pct": "-0.06%"
+          "close": "12,175.00",
+          "chg": "147.00",
+          "chg_pct": "-1.19%"
         }
       ]
     },
@@ -149,23 +149,23 @@
         {
           "name": "미국 국채 10년",
           "symbol": "US10YY",
-          "close": "5.08",
-          "chg": "0.01",
-          "chg_pct": "+0.20%"
+          "close": "5.01",
+          "chg": "0.07",
+          "chg_pct": "-1.38%"
         },
         {
           "name": "미국 국채 2년",
           "symbol": "US2YY",
-          "close": "4.86",
-          "chg": "0.00",
-          "chg_pct": "0.00%"
+          "close": "4.79",
+          "chg": "0.07",
+          "chg_pct": "-1.44%"
         },
         {
           "name": "미국 국채 30년",
           "symbol": "US30YY",
-          "close": "5.42",
-          "chg": "0.00",
-          "chg_pct": "0.00%"
+          "close": "5.37",
+          "chg": "0.05",
+          "chg_pct": "-0.92%"
         },
         {
           "name": "일본 국채 10년",
