@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-07T09:33:10.051708+09:00",
+  "collected_at": "2026-12-07T11:02:19.048380+09:00",
   "source": "datacenter.hankyung.com",
   "categories": {
     "major-indices": {
@@ -62,30 +62,30 @@
         {
           "name": "미국",
           "symbol": "USDKRW",
-          "close": "1,315.72",
-          "chg": "1.80",
-          "chg_pct": "-0.14%"
+          "close": "1,313.65",
+          "chg": "3.87",
+          "chg_pct": "-0.29%"
         },
         {
           "name": "유로",
           "symbol": "EURKRW",
-          "close": "1,426.99",
-          "chg": "0.51",
-          "chg_pct": "-0.04%"
+          "close": "1,427.39",
+          "chg": "0.40",
+          "chg_pct": "+0.03%"
         },
         {
           "name": "일본",
           "symbol": "JPYKRW",
-          "close": "818.67",
-          "chg": "0.79",
-          "chg_pct": "-0.10%"
+          "close": "816.66",
+          "chg": "2.80",
+          "chg_pct": "-0.34%"
         },
         {
           "name": "중국",
           "symbol": "CNYKRW",
-          "close": "197.22",
-          "chg": "0.28",
-          "chg_pct": "-0.14%"
+          "close": "196.91",
+          "chg": "0.59",
+          "chg_pct": "-0.30%"
         }
       ]
     },
@@ -170,9 +170,9 @@
         {
           "name": "일본 국채 10년",
           "symbol": "JP10YY",
-          "close": "2.81",
+          "close": "2.78",
           "chg": "0.03",
-          "chg_pct": "+0.97%"
+          "chg_pct": "-0.96%"
         }
       ]
     }
