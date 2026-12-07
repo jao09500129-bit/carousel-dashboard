@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-06 23:11 KST",
+  "as_of": "2026-12-07 09:33 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
     "https://datacenter.hankyung.com/"
   ],
-  "headline": "엔비디아 7.8% 급락…오픈AI 매출 우려까지 덮쳐 [뉴욕증시 브리핑]",
+  "headline": "美·中 갈등 유탄 맞은 솔리다임",
   "us_market_snapshot": [],
   "themes": [
     {
-      "title": "엔비디아 7.8% 급락…오픈AI 매출 우려까지 덮쳐 [뉴욕증시 브리핑]",
+      "title": "美·中 갈등 유탄 맞은 솔리다임",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026120509717"
+      "url": "https://www.hankyung.com/article/2026120624291"
     },
     {
       "title": "오픈AI가 망친 반등+젠슨 다시 사임?…\"AI, 터지는 게 아니라 꺼진다\" [김현석의 월스트리트나우]",
@@ -19,14 +19,14 @@
       "url": "https://www.hankyung.com/article/202612051052i"
     },
     {
-      "title": "정치쇼 전락한 젠슨 황 청문회...고용 감소에 대한 Fed의 자세[월가 백브리핑]",
+      "title": "젠슨 황 복귀에도 1320조 넘게 증발…엔비디아 덮친 '겹악재'",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612050928i"
+      "url": "https://www.hankyung.com/article/2026120623901"
     },
     {
-      "title": "\"고용 감소에도 12월 금리 올린다\"…두 차례 추가 인상 가능성은 약화 [Fed 워치]",
+      "title": "젠슨 황 조사하는 한국계 '권력자 저승사자'…난처한 이유",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612050906i"
+      "url": "https://www.hankyung.com/article/202612072846H"
     }
   ],
   "today_kr_focus": [],
@@ -44,7 +44,7 @@
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-06T23:10:50.983767+09:00",
+    "collected_at": "2026-12-07T09:33:10.051708+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -107,9 +107,9 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,317.52",
-            "chg": "0.16",
-            "chg_pct": "+0.01%"
+            "close": "1,315.72",
+            "chg": "1.80",
+            "chg_pct": "-0.14%"
           },
           {
             "name": "유로",
@@ -121,16 +121,16 @@
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "819.46",
-            "chg": "0.77",
-            "chg_pct": "-0.09%"
+            "close": "818.67",
+            "chg": "0.79",
+            "chg_pct": "-0.10%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "197.50",
-            "chg": "0.26",
-            "chg_pct": "-0.13%"
+            "close": "197.22",
+            "chg": "0.28",
+            "chg_pct": "-0.14%"
           }
         ]
       },
