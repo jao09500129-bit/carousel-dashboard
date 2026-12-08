@@ -1,27 +1,27 @@
 {
-  "as_of": "2026-12-08 16:01 KST",
+  "as_of": "2026-12-08 17:24 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
     "https://datacenter.hankyung.com/"
   ],
-  "headline": "스페이스X·테슬라 합병 무산…나스닥 1.49%↓ [뉴욕증시 브리핑]",
+  "headline": "주가 하락보다 무서운 세금…합병 무산에 한숨 돌린 서학개미",
   "us_market_snapshot": [],
   "themes": [
     {
-      "title": "스페이스X·테슬라 합병 무산…나스닥 1.49%↓ [뉴욕증시 브리핑]",
+      "title": "주가 하락보다 무서운 세금…합병 무산에 한숨 돌린 서학개미",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026120853716"
+      "url": "https://www.hankyung.com/article/202612086843i"
     },
     {
-      "title": "합병무산에 실망한 테슬라 투자자...엔비디아 사태까지 겹치며 산타랠리 위협 [박신영의 개장전 요것만]",
+      "title": "엔비디아 중국과 비밀 합의?, 마이크론 등급 하향…그런데 \"반도체 강세\" 돌아선 MS [김현석의 월스트리트나우]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612085266i"
+      "url": "https://www.hankyung.com/article/202612085327i"
     },
     {
-      "title": "삼전닉스 독주에 도전장…\"中 CXMT, 지난달 HBM3E 양산 시작\"",
+      "title": "기술주 투매 극단적 수준…\"지금이 바닥\" 반등 베팅도 [월가 업&다운]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026120750467"
+      "url": "https://www.hankyung.com/article/202612085336i"
     },
     {
       "title": "테슬라·스페이스X '몸값', 서로 너무 비싸게 불렀다",
@@ -35,16 +35,16 @@
     "axes": [
       {
         "axis": "환율 민감 회전축",
-        "view": "USDKRW +0.62% (원화 약세). 수출주(반도체·자동차) 마진 호조 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
+        "view": "USDKRW +0.70% (원화 약세). 수출주(반도체·자동차) 마진 호조 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
         "confidence": "낮음 — 단기 변동성 큼",
         "trigger_metric": "USDKRW",
-        "trigger_value": "+0.62%"
+        "trigger_value": "+0.70%"
       }
     ],
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-08T16:00:56.782935+09:00",
+    "collected_at": "2026-12-08T17:24:03.972092+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -107,30 +107,30 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,321.16",
-            "chg": "8.18",
-            "chg_pct": "+0.62%"
+            "close": "1,322.19",
+            "chg": "9.21",
+            "chg_pct": "+0.70%"
           },
           {
             "name": "유로",
             "symbol": "EURKRW",
-            "close": "1,436.44",
-            "chg": "9.94",
+            "close": "1,436.46",
+            "chg": "9.96",
             "chg_pct": "+0.70%"
           },
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "823.67",
-            "chg": "4.54",
-            "chg_pct": "+0.55%"
+            "close": "823.83",
+            "chg": "4.70",
+            "chg_pct": "+0.57%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "198.25",
-            "chg": "1.44",
-            "chg_pct": "+0.73%"
+            "close": "198.37",
+            "chg": "1.56",
+            "chg_pct": "+0.79%"
           }
         ]
       },
