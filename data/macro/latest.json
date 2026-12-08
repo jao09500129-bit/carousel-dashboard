@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-08T09:33:16.541800+09:00",
+  "collected_at": "2026-12-08T11:02:19.550832+09:00",
   "source": "datacenter.hankyung.com",
   "categories": {
     "major-indices": {
@@ -62,30 +62,30 @@
         {
           "name": "미국",
           "symbol": "USDKRW",
-          "close": "1,313.24",
-          "chg": "0.26",
-          "chg_pct": "+0.02%"
+          "close": "1,314.70",
+          "chg": "1.72",
+          "chg_pct": "+0.13%"
         },
         {
           "name": "유로",
           "symbol": "EURKRW",
-          "close": "1,428.01",
-          "chg": "1.51",
-          "chg_pct": "+0.11%"
+          "close": "1,429.45",
+          "chg": "2.95",
+          "chg_pct": "+0.21%"
         },
         {
           "name": "일본",
           "symbol": "JPYKRW",
-          "close": "819.55",
-          "chg": "0.42",
-          "chg_pct": "+0.05%"
+          "close": "820.27",
+          "chg": "1.14",
+          "chg_pct": "+0.14%"
         },
         {
           "name": "중국",
           "symbol": "CNYKRW",
-          "close": "196.98",
-          "chg": "0.17",
-          "chg_pct": "+0.09%"
+          "close": "197.21",
+          "chg": "0.40",
+          "chg_pct": "+0.20%"
         }
       ]
     },
@@ -102,30 +102,30 @@
         {
           "name": "니켈",
           "symbol": "LMENIC",
-          "close": "15,430.00",
-          "chg": "195.00",
-          "chg_pct": "-1.25%"
+          "close": "15,270.00",
+          "chg": "160.00",
+          "chg_pct": "-1.04%"
         },
         {
           "name": "알루미늄 H/G 캐시",
           "symbol": "LMEALC",
-          "close": "2,997.50",
-          "chg": "87.00",
-          "chg_pct": "+2.99%"
+          "close": "2,960.50",
+          "chg": "37.00",
+          "chg_pct": "-1.23%"
         },
         {
           "name": "전기동",
           "symbol": "LMECOC",
-          "close": "12,106.50",
-          "chg": "170.00",
-          "chg_pct": "-1.38%"
+          "close": "12,075.50",
+          "chg": "31.00",
+          "chg_pct": "-0.26%"
         },
         {
           "name": "전기동 3M",
           "symbol": "LMECOF",
-          "close": "12,175.00",
-          "chg": "147.00",
-          "chg_pct": "-1.19%"
+          "close": "12,145.00",
+          "chg": "30.00",
+          "chg_pct": "-0.25%"
         }
       ]
     },
@@ -170,9 +170,9 @@
         {
           "name": "일본 국채 10년",
           "symbol": "JP10YY",
-          "close": "2.78",
-          "chg": "0.03",
-          "chg_pct": "-0.96%"
+          "close": "2.77",
+          "chg": "0.01",
+          "chg_pct": "-0.43%"
         }
       ]
     }
