@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-09 11:02 KST",
+  "as_of": "2026-12-09 13:02 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
     "https://datacenter.hankyung.com/"
   ],
-  "headline": "서학개미의 베팅…한달간 美 반도체 3배 레버리지 1.6조 사들였다",
+  "headline": "엔트로픽의 보안시장 공습…살아남을 보안주는? [박신영의 월가 아나토미]",
   "us_market_snapshot": [],
   "themes": [
     {
-      "title": "서학개미의 베팅…한달간 美 반도체 3배 레버리지 1.6조 사들였다",
+      "title": "엔트로픽의 보안시장 공습…살아남을 보안주는? [박신영의 월가 아나토미]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026120984966"
+      "url": "https://www.hankyung.com/article/202612098035i"
     },
     {
       "title": "매파 인상→2018년 악몽, 비둘기파 인상→산타 랠리? [김현석의 월스트리트나우]",
@@ -44,7 +44,7 @@
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-09T11:02:26.686254+09:00",
+    "collected_at": "2026-12-09T13:02:18.847304+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -107,30 +107,30 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,318.09",
-            "chg": "1.74",
+            "close": "1,318.10",
+            "chg": "1.73",
             "chg_pct": "-0.13%"
           },
           {
             "name": "유로",
             "symbol": "EURKRW",
-            "close": "1,432.15",
-            "chg": "0.12",
+            "close": "1,432.20",
+            "chg": "0.17",
             "chg_pct": "+0.01%"
           },
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "818.93",
-            "chg": "2.32",
-            "chg_pct": "-0.28%"
+            "close": "819.35",
+            "chg": "1.90",
+            "chg_pct": "-0.23%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "197.44",
-            "chg": "0.53",
-            "chg_pct": "-0.27%"
+            "close": "197.49",
+            "chg": "0.48",
+            "chg_pct": "-0.24%"
           }
         ]
       },
