@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10 13:02 KST",
+  "as_of": "2026-12-10 15:02 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
@@ -44,7 +44,7 @@
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-10T13:02:35.749293+09:00",
+    "collected_at": "2026-12-10T15:02:24.195736+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -107,30 +107,30 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,318.98",
-            "chg": "0.39",
-            "chg_pct": "-0.03%"
+            "close": "1,320.95",
+            "chg": "1.58",
+            "chg_pct": "+0.12%"
           },
           {
             "name": "유로",
             "symbol": "EURKRW",
-            "close": "1,435.40",
-            "chg": "0.57",
-            "chg_pct": "+0.04%"
+            "close": "1,436.83",
+            "chg": "2.00",
+            "chg_pct": "+0.14%"
           },
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "818.69",
-            "chg": "0.54",
-            "chg_pct": "+0.07%"
+            "close": "820.69",
+            "chg": "2.54",
+            "chg_pct": "+0.31%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "197.59",
-            "chg": "0.05",
-            "chg_pct": "-0.03%"
+            "close": "197.93",
+            "chg": "0.29",
+            "chg_pct": "+0.15%"
           }
         ]
       },
@@ -180,16 +180,16 @@
           {
             "name": "국고10년",
             "symbol": "KR10Y",
-            "close": "3.83",
-            "chg": "0.00",
-            "chg_pct": "+0.03%"
+            "close": "3.72",
+            "chg": "0.11",
+            "chg_pct": "-2.82%"
           },
           {
             "name": "국고3년",
             "symbol": "KR3Y",
-            "close": "3.68",
-            "chg": "0.02",
-            "chg_pct": "+0.66%"
+            "close": "3.61",
+            "chg": "0.07",
+            "chg_pct": "-1.93%"
           },
           {
             "name": "미국 국채 10년",
