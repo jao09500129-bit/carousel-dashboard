@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10 16:01 KST (fallback)",
+  "as_of": "2026-12-10 20:24 KST (fallback)",
   "sources": [
     "https://www.hankyung.com/globalmarket",
     "https://www.hankyung.com/globalmarket/news-wallstreet-now",
@@ -110,7 +110,7 @@
     "note": "★ 모든 함의는 가설. 백테스트로 alpha 검증 전 직접 매매 사용 금지. 회전목마 R&D의 *환경 인식* 보조 자료로만 활용."
   },
   "macro": {
-    "collected_at": "2026-12-10T16:01:02.316899+09:00",
+    "collected_at": "2026-12-10T20:23:45.192479+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
