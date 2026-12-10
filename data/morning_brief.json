@@ -1,50 +1,50 @@
 {
-  "as_of": "2026-12-09 23:11 KST",
+  "as_of": "2026-12-10 09:33 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
     "https://datacenter.hankyung.com/"
   ],
-  "headline": "엔트로픽의 보안시장 공습…살아남을 보안주는? [박신영의 월가 아나토미]",
+  "headline": "美금리 인상에도 워시 발언에 낙폭 만회…반도체지수 3.29%↑ [뉴욕증시 브리핑]",
   "us_market_snapshot": [],
   "themes": [
     {
-      "title": "엔트로픽의 보안시장 공습…살아남을 보안주는? [박신영의 월가 아나토미]",
+      "title": "美금리 인상에도 워시 발언에 낙폭 만회…반도체지수 3.29%↑ [뉴욕증시 브리핑]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612098035i"
+      "url": "https://www.hankyung.com/article/2026121005576"
     },
     {
-      "title": "매파 인상→2018년 악몽, 비둘기파 인상→산타 랠리? [김현석의 월스트리트나우]",
+      "title": "점도표는 슈퍼 매파, 워시 이 말에 상승 전환…'자사주 매입' 마이크론 폭등 [김현석의 월스트리트나우]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612097901i"
+      "url": "https://www.hankyung.com/article/202612100836i"
     },
     {
-      "title": "기술주 반등에 주요지수 동반 상승…AI 소프트웨어·보안↑ [뉴욕증시 브리핑]",
+      "title": "브로드컴, 매출 전망 시장 예상 상회…AI 반도체 약진",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026120979026"
+      "url": "https://www.hankyung.com/article/202612100612i"
     },
     {
-      "title": "월가 \"12월 25bp 인상\" 한목소리…관건은 내년 한 번이냐, 두 번이냐 [Fed 워치]",
+      "title": "\"예상범위 안의 매파\"…Fed 금리인상에도 뉴욕증시 안도한 이유[12월 FOMC 종합분석]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612097780i"
+      "url": "https://www.hankyung.com/article/202612100804i"
     }
   ],
   "today_kr_focus": [],
   "carousel_implications": {
-    "regime": "혼조 — 명확한 방향성 부족 (가설)",
+    "regime": "금리 변동 주도 (-9.0bp) (가설)",
     "axes": [
       {
-        "axis": "관찰 대기",
-        "view": "주요 매크로 지표 모두 임계치 이하. 큰 변동 없음 — 회전축 신호 약함. 기존 포지션 유지·관찰.",
-        "confidence": "낮음 — 신호 부재",
-        "trigger_metric": "",
-        "trigger_value": ""
+        "axis": "금리 민감 회전축",
+        "view": "미국 10년 yield -9.0bp 하락. 리츠·고배당·장기 그로스 비중에 영향. 회전 진입 시 듀레이션 노출 재점검 필요.",
+        "confidence": "중 — 백테스트 미검증",
+        "trigger_metric": "미국 10년 yield",
+        "trigger_value": "-9.0bp"
       }
     ],
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-09T23:10:52.960847+09:00",
+    "collected_at": "2026-12-10T09:33:13.063896+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -53,23 +53,23 @@
           {
             "name": "나스닥",
             "symbol": "NASDAQ",
-            "close": "24,026.11",
-            "chg": "200.07",
-            "chg_pct": "+0.84%"
+            "close": "24,063.38",
+            "chg": "37.27",
+            "chg_pct": "+0.16%"
           },
           {
             "name": "다우존스",
             "symbol": "DJIA",
-            "close": "50,738.80",
-            "chg": "318.19",
-            "chg_pct": "+0.63%"
+            "close": "50,735.17",
+            "chg": "3.63",
+            "chg_pct": "-0.01%"
           },
           {
             "name": "S&P 500",
             "symbol": "SP500",
-            "close": "7,257.08",
-            "chg": "34.54",
-            "chg_pct": "+0.48%"
+            "close": "7,258.07",
+            "chg": "0.99",
+            "chg_pct": "+0.01%"
           },
           {
             "name": "NIKKEI 225",
@@ -88,9 +88,9 @@
           {
             "name": "독일",
             "symbol": "DAX",
-            "close": "25,758.99",
-            "chg": "40.37",
-            "chg_pct": "-0.16%"
+            "close": "25,975.26",
+            "chg": "216.27",
+            "chg_pct": "+0.84%"
           },
           {
             "name": "홍콩",
@@ -107,30 +107,30 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,320.09",
-            "chg": "0.26",
-            "chg_pct": "+0.02%"
+            "close": "1,317.84",
+            "chg": "1.53",
+            "chg_pct": "-0.12%"
           },
           {
             "name": "유로",
             "symbol": "EURKRW",
-            "close": "1,436.01",
-            "chg": "3.98",
-            "chg_pct": "+0.28%"
+            "close": "1,434.98",
+            "chg": "0.15",
+            "chg_pct": "+0.01%"
           },
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "818.45",
-            "chg": "2.80",
-            "chg_pct": "-0.34%"
+            "close": "818.07",
+            "chg": "0.08",
+            "chg_pct": "-0.01%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "197.76",
-            "chg": "0.21",
-            "chg_pct": "-0.11%"
+            "close": "197.49",
+            "chg": "0.15",
+            "chg_pct": "-0.08%"
           }
         ]
       },
@@ -140,9 +140,9 @@
           {
             "name": "두바이유 현물",
             "symbol": "DUBAIF",
-            "close": "84.10",
-            "chg": "1.60",
-            "chg_pct": "-1.87%"
+            "close": "84.71",
+            "chg": "0.61",
+            "chg_pct": "+0.73%"
           },
           {
             "name": "니켈",
@@ -194,23 +194,23 @@
           {
             "name": "미국 국채 10년",
             "symbol": "US10YY",
-            "close": "5.01",
-            "chg": "0.00",
-            "chg_pct": "0.00%"
+            "close": "4.92",
+            "chg": "0.09",
+            "chg_pct": "-1.80%"
           },
           {
             "name": "미국 국채 2년",
             "symbol": "US2YY",
-            "close": "4.83",
-            "chg": "0.04",
-            "chg_pct": "+0.84%"
+            "close": "4.78",
+            "chg": "0.05",
+            "chg_pct": "-1.04%"
           },
           {
             "name": "미국 국채 30년",
             "symbol": "US30YY",
-            "close": "5.38",
-            "chg": "0.01",
-            "chg_pct": "+0.19%"
+            "close": "5.31",
+            "chg": "0.07",
+            "chg_pct": "-1.30%"
           },
           {
             "name": "일본 국채 10년",
