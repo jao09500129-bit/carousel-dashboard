@@ -1,24 +1,24 @@
 {
-  "computed_at": "2026-12-10T23:10:59.428832+09:00",
-  "score": 47,
+  "computed_at": "2026-12-11T09:33:16.639932+09:00",
+  "score": 28,
   "label": "FEAR",
-  "label_kr": "약간 조심",
-  "label_emoji": "😟",
+  "label_kr": "불안",
+  "label_emoji": "🥶",
   "components": {
-    "volatility": 61.9,
+    "volatility": 6.7,
     "divergence": 50,
     "target_up_ratio": 50,
     "publish_freq": 0.0,
-    "rotation_velocity": 60
+    "rotation_velocity": 30
   },
   "raw": {
-    "vol_sum": 7.63,
+    "vol_sum": 18.66,
     "n_divergence": 0,
     "n_signals": 0,
     "target_up": 0,
     "target_down": 0,
     "total_items": 0,
-    "velocity": "중간"
+    "velocity": "빠름"
   },
   "note": "★ 추정 — Bloomberg Fear&Greed 영감, 5-factor 가중합. 백테스트 미검증."
 }
