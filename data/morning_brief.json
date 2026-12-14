@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14 09:33 KST",
+  "as_of": "2026-12-14 11:02 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
@@ -39,12 +39,19 @@
         "confidence": "중 — 백테스트 미검증",
         "trigger_metric": "미국 10년 yield",
         "trigger_value": "-5.0bp"
+      },
+      {
+        "axis": "환율 민감 회전축",
+        "view": "USDKRW -0.42% (원화 강세). 내수주 / 외국인 수급 우호 가능 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
+        "confidence": "낮음 — 단기 변동성 큼",
+        "trigger_metric": "USDKRW",
+        "trigger_value": "-0.42%"
       }
     ],
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-14T09:33:10.524553+09:00",
+    "collected_at": "2026-12-14T11:02:15.607245+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -107,9 +114,9 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,323.20",
-            "chg": "2.11",
-            "chg_pct": "-0.16%"
+            "close": "1,319.72",
+            "chg": "5.59",
+            "chg_pct": "-0.42%"
           },
           {
             "name": "유로",
@@ -121,16 +128,16 @@
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "819.95",
-            "chg": "1.26",
-            "chg_pct": "-0.15%"
+            "close": "817.86",
+            "chg": "3.35",
+            "chg_pct": "-0.41%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "198.09",
-            "chg": "0.34",
-            "chg_pct": "-0.17%"
+            "close": "197.58",
+            "chg": "0.85",
+            "chg_pct": "-0.43%"
           }
         ]
       },
@@ -215,9 +222,9 @@
           {
             "name": "일본 국채 10년",
             "symbol": "JP10YY",
-            "close": "2.68",
-            "chg": "0.01",
-            "chg_pct": "-0.48%"
+            "close": "2.59",
+            "chg": "0.10",
+            "chg_pct": "-3.54%"
           }
         ]
       }
