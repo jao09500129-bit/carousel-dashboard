@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T11:01:29+09:00",
+  "updated_at": "2026-12-15T13:01:31+09:00",
   "mask_policy": "level_1_safest (코드+이름+%+PnL% only)",
   "m21": {
     "regime": "RANGE_QUIET",
@@ -73,26 +73,26 @@
     "raw_text": "──────────────────────────────────────────────────\n  m26 (병렬 추적용 — 매매 X)\n──────────────────────────────────────────────────\n  Gate: ✓ 정상 (m22 trigger 미발동)\n  → m26 신호 = m21 신호 (동일)\n\n  지표 (lag1, 2026-12-14):\n    SP500_ret:  +0.28% (tau ≤ -2.70%)\n    VIX_z252:   +1.25 (tau ≥ +2.00)"
   },
   "portfolio": {
-    "total_return_pct": -24.89,
-    "cash_pct": 3.2,
+    "total_return_pct": -25.46,
+    "cash_pct": 3.3,
     "holdings": [
       {
         "code": "069500",
         "name": "KODEX 200",
-        "weight_pct": 37.99,
-        "pnl_pct": -2.08
+        "weight_pct": 38.09,
+        "pnl_pct": -2.56
       },
       {
         "code": "122630",
         "name": "KODEX 레버리지",
-        "weight_pct": 58.76,
-        "pnl_pct": -4.61
+        "weight_pct": 58.63,
+        "pnl_pct": -5.55
       }
     ],
-    "last_updated": "2026-12-15T11:01:23.570192",
+    "last_updated": "2026-12-15T13:01:27.514732",
     "since_start_days": 137,
     "annualized": {
-      "cagr_pct": -54.73,
+      "cagr_pct": -55.68,
       "n_trading_days": 91,
       "method": "(1+누적수익률)^(252/N)-1 · N=거래일 수(주말·휴장일 제외)",
       "reference_only": false
@@ -246,12 +246,12 @@
       "vol_off_pct": 19.38
     },
     "note": "m28h SHADOW — 실제 매매는 m21 그대로. 추적/평가용. SHADOW 관찰 (미채택 · 의사결정에 쓰지 않음). 채택된 알파 0 — 과거 백테스트 수치는 in-sample·미검증이라 공개하지 않는다(235차).",
-    "updated_at": "2026-12-15T11:01:31+09:00"
+    "updated_at": "2026-12-15T13:01:33+09:00"
   },
   "m30_shadow": null,
   "m37_shadow": {
     "date": "2026-12-14",
-    "updated_at": "2026-12-15T11:01:32+09:00",
+    "updated_at": "2026-12-15T13:01:34+09:00",
     "m21": {
       "wl": 1.6162,
       "ws": 0.0
@@ -637,7 +637,7 @@
       },
       {
         "date": "2026-12-15",
-        "total_return_pct": -24.89
+        "total_return_pct": -25.46
       }
     ],
     "trade_history": [
@@ -2519,7 +2519,7 @@
       },
       {
         "date": "2026-12-15",
-        "drawdown_pct": -31.92
+        "drawdown_pct": -32.43
       }
     ],
     "two_curves": {
@@ -3517,7 +3517,7 @@
       ],
       "note": "두 곡선은 모집단이 다르다 — 섞어 읽지 마라. 손절 임계는 '현재 트랙' 위에서만 의미가 있다."
     },
-    "generated_at": "2026-12-15T11:01:38"
+    "generated_at": "2026-12-15T13:01:40"
   },
   "evaluation": {
     "month1_review": "2026-08-31",
@@ -3551,7 +3551,7 @@
         "daily_loss": {
           "enabled": true,
           "threshold_pct": -6.0,
-          "today_pct": -3.51,
+          "today_pct": -4.19,
           "state": "normal"
         },
         "strategy_review": {
