@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-16 09:33 KST",
+  "as_of": "2026-12-16 11:02 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
     "https://datacenter.hankyung.com/"
   ],
-  "headline": "다우지수, 올해 상승분 다 내놨다…엔비디아 연중 최저 [뉴욕증시 브리핑]",
+  "headline": "엔비디아 GPU 중국 수출 제한…미국에 부메랑 되나[박신영의 월가 아나토미]",
   "us_market_snapshot": [],
   "themes": [
     {
-      "title": "다우지수, 올해 상승분 다 내놨다…엔비디아 연중 최저 [뉴욕증시 브리핑]",
+      "title": "엔비디아 GPU 중국 수출 제한…미국에 부메랑 되나[박신영의 월가 아나토미]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026121623946"
+      "url": "https://www.hankyung.com/article/202612163242i"
     },
     {
       "title": "오라클 10% 폭등에도 꺾어진 반등…나스닥·다우 올해 마이너스 전환 [김현석의 월스트리트나우]",
@@ -35,16 +35,16 @@
     "axes": [
       {
         "axis": "환율 민감 회전축",
-        "view": "USDKRW +0.70% (원화 약세). 수출주(반도체·자동차) 마진 호조 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
+        "view": "USDKRW +1.17% (원화 약세). 수출주(반도체·자동차) 마진 호조 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
         "confidence": "낮음 — 단기 변동성 큼",
         "trigger_metric": "USDKRW",
-        "trigger_value": "+0.70%"
+        "trigger_value": "+1.17%"
       }
     ],
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-16T09:33:14.347989+09:00",
+    "collected_at": "2026-12-16T11:02:17.355319+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -107,30 +107,30 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,349.13",
-            "chg": "9.43",
-            "chg_pct": "+0.70%"
+            "close": "1,355.43",
+            "chg": "15.73",
+            "chg_pct": "+1.17%"
           },
           {
             "name": "유로",
             "symbol": "EURKRW",
-            "close": "1,451.93",
-            "chg": "11.35",
-            "chg_pct": "+0.79%"
+            "close": "1,457.85",
+            "chg": "17.27",
+            "chg_pct": "+1.20%"
           },
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "833.40",
-            "chg": "6.11",
-            "chg_pct": "+0.74%"
+            "close": "838.05",
+            "chg": "10.76",
+            "chg_pct": "+1.30%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "201.23",
-            "chg": "0.63",
-            "chg_pct": "+0.31%"
+            "close": "202.26",
+            "chg": "1.66",
+            "chg_pct": "+0.83%"
           }
         ]
       },
@@ -147,30 +147,30 @@
           {
             "name": "니켈",
             "symbol": "LMENIC",
-            "close": "14,940.00",
-            "chg": "85.00",
-            "chg_pct": "-0.57%"
+            "close": "14,830.00",
+            "chg": "110.00",
+            "chg_pct": "-0.74%"
           },
           {
             "name": "알루미늄 H/G 캐시",
             "symbol": "LMEALC",
-            "close": "3,071.00",
-            "chg": "96.00",
-            "chg_pct": "+3.23%"
+            "close": "2,770.00",
+            "chg": "301.00",
+            "chg_pct": "-9.80%"
           },
           {
             "name": "전기동",
             "symbol": "LMECOC",
-            "close": "11,696.00",
-            "chg": "311.00",
-            "chg_pct": "-2.59%"
+            "close": "11,510.50",
+            "chg": "185.50",
+            "chg_pct": "-1.59%"
           },
           {
             "name": "전기동 3M",
             "symbol": "LMECOF",
-            "close": "11,758.00",
-            "chg": "297.50",
-            "chg_pct": "-2.47%"
+            "close": "11,580.00",
+            "chg": "178.00",
+            "chg_pct": "-1.51%"
           }
         ]
       },
@@ -215,9 +215,9 @@
           {
             "name": "일본 국채 10년",
             "symbol": "JP10YY",
-            "close": "2.59",
-            "chg": "0.01",
-            "chg_pct": "+0.19%"
+            "close": "2.62",
+            "chg": "0.03",
+            "chg_pct": "+1.16%"
           }
         ]
       }
