@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T15:01:34+09:00",
+  "updated_at": "2026-12-16T16:00:03+09:00",
   "mask_policy": "level_1_safest (코드+이름+%+PnL% only)",
   "m21": {
     "regime": "RANGE_QUIET",
@@ -73,27 +73,27 @@
     "raw_text": "──────────────────────────────────────────────────\n  m26 (병렬 추적용 — 매매 X)\n──────────────────────────────────────────────────\n  Gate: ✓ 정상 (m22 trigger 미발동)\n  → m26 신호 = m21 신호 (동일)\n\n  지표 (lag1, 2026-12-15):\n    SP500_ret:  -1.15% (tau ≤ -2.70%)\n    VIX_z252:   +1.60 (tau ≥ +2.00)"
   },
   "portfolio": {
-    "total_return_pct": -23.25,
-    "cash_pct": 2.4,
+    "total_return_pct": -22.92,
+    "cash_pct": 2.3,
     "holdings": [
       {
         "code": "069500",
         "name": "KODEX 200",
-        "weight_pct": 49.78,
-        "pnl_pct": 0.33
+        "weight_pct": 49.67,
+        "pnl_pct": 0.57
       },
       {
         "code": "122630",
         "name": "KODEX 레버리지",
-        "weight_pct": 47.87,
-        "pnl_pct": -1.46
+        "weight_pct": 47.98,
+        "pnl_pct": -0.8
       }
     ],
-    "last_updated": "2026-12-16T15:01:28.247542",
+    "last_updated": "2026-12-16T16:00:02.493493",
     "since_start_days": 138,
     "annualized": {
-      "cagr_pct": -51.57,
-      "n_trading_days": 92,
+      "cagr_pct": -50.61,
+      "n_trading_days": 93,
       "method": "(1+누적수익률)^(252/N)-1 · N=거래일 수(주말·휴장일 제외)",
       "reference_only": false
     }
@@ -246,12 +246,12 @@
       "vol_off_pct": 19.38
     },
     "note": "m28h SHADOW — 실제 매매는 m21 그대로. 추적/평가용. SHADOW 관찰 (미채택 · 의사결정에 쓰지 않음). 채택된 알파 0 — 과거 백테스트 수치는 in-sample·미검증이라 공개하지 않는다(235차).",
-    "updated_at": "2026-12-16T15:01:36+09:00"
+    "updated_at": "2026-12-16T16:00:06+09:00"
   },
   "m30_shadow": null,
   "m37_shadow": {
     "date": "2026-12-15",
-    "updated_at": "2026-12-16T15:01:37+09:00",
+    "updated_at": "2026-12-16T16:00:07+09:00",
     "m21": {
       "wl": 1.501,
       "ws": 0.0
@@ -641,7 +641,7 @@
       },
       {
         "date": "2026-12-16",
-        "total_return_pct": -23.25
+        "total_return_pct": -22.92
       }
     ],
     "trade_history": [
@@ -2161,8 +2161,8 @@
         "date": "2026-12-16",
         "track": 2,
         "action_short": "🟢 BUY",
-        "return_pct": -27.19,
-        "memo": "KIS API 자동 갱신 [자동갱신 12-16 09:10]"
+        "return_pct": -22.92,
+        "memo": "KIS API 자동 갱신 [자동갱신 12-16 15:40]"
       }
     ],
     "track_start": "2026-07-31",
@@ -2534,7 +2534,7 @@
       },
       {
         "date": "2026-12-16",
-        "drawdown_pct": -30.43
+        "drawdown_pct": -30.13
       }
     ],
     "two_curves": {
@@ -2900,15 +2900,15 @@
           },
           {
             "date": "2026-12-16",
-            "pct": -27.19
+            "pct": -22.92
           }
         ],
         "metrics": {
           "n_days": 89,
-          "cagr_pct": -59.28,
-          "sharpe": -0.83,
-          "mdd_pct": -34.0,
-          "calmar": -1.74,
+          "cagr_pct": -52.15,
+          "sharpe": -0.62,
+          "mdd_pct": -31.84,
+          "calmar": -1.64,
           "method": "(1+누적수익률)^(252/N)-1 · N=거래일 수(주말·휴장일 제외)",
           "note": "89거래일 표본 · 연환산 참고치 · rf=0"
         }
@@ -3518,15 +3518,15 @@
           },
           {
             "date": "2026-12-16",
-            "pct": -10.56
+            "pct": -5.31
           }
         ],
         "metrics": {
           "n_days": 150,
-          "cagr_pct": -19.46,
-          "sharpe": 0.05,
-          "mdd_pct": -42.12,
-          "calmar": -0.46,
+          "cagr_pct": -11.37,
+          "sharpe": 0.18,
+          "mdd_pct": -40.23,
+          "calmar": -0.28,
           "method": "(1+누적수익률)^(252/N)-1 · N=거래일 수(주말·휴장일 제외)",
           "note": "150거래일 표본 · 연환산 참고치 · rf=0"
         }
@@ -3540,7 +3540,7 @@
       ],
       "note": "두 곡선은 모집단이 다르다 — 섞어 읽지 마라. 손절 임계는 '현재 트랙' 위에서만 의미가 있다."
     },
-    "generated_at": "2026-12-16T15:01:43"
+    "generated_at": "2026-12-16T16:00:13"
   },
   "evaluation": {
     "month1_review": "2026-08-31",
@@ -3574,7 +3574,7 @@
         "daily_loss": {
           "enabled": true,
           "threshold_pct": -6.0,
-          "today_pct": 0.66,
+          "today_pct": 1.55,
           "state": "normal"
         },
         "strategy_review": {
