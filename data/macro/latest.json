@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-17T13:02:19.379183+09:00",
+  "collected_at": "2026-12-17T15:02:26.121666+09:00",
   "source": "datacenter.hankyung.com",
   "categories": {
     "major-indices": {
@@ -62,30 +62,30 @@
         {
           "name": "미국",
           "symbol": "USDKRW",
-          "close": "1,349.34",
-          "chg": "5.75",
-          "chg_pct": "-0.42%"
+          "close": "1,347.14",
+          "chg": "7.95",
+          "chg_pct": "-0.59%"
         },
         {
           "name": "유로",
           "symbol": "EURKRW",
-          "close": "1,441.05",
-          "chg": "9.81",
-          "chg_pct": "-0.68%"
+          "close": "1,438.45",
+          "chg": "12.41",
+          "chg_pct": "-0.86%"
         },
         {
           "name": "일본",
           "symbol": "JPYKRW",
-          "close": "832.36",
-          "chg": "4.60",
-          "chg_pct": "-0.55%"
+          "close": "830.95",
+          "chg": "6.01",
+          "chg_pct": "-0.72%"
         },
         {
           "name": "중국",
           "symbol": "CNYKRW",
-          "close": "201.08",
-          "chg": "1.08",
-          "chg_pct": "-0.53%"
+          "close": "200.70",
+          "chg": "1.46",
+          "chg_pct": "-0.72%"
         }
       ]
     },
@@ -135,16 +135,16 @@
         {
           "name": "국고10년",
           "symbol": "KR10Y",
-          "close": "3.57",
-          "chg": "0.02",
-          "chg_pct": "-0.42%"
+          "close": "3.64",
+          "chg": "0.07",
+          "chg_pct": "+1.90%"
         },
         {
           "name": "국고3년",
           "symbol": "KR3Y",
-          "close": "3.48",
-          "chg": "0.06",
-          "chg_pct": "-1.59%"
+          "close": "3.50",
+          "chg": "0.02",
+          "chg_pct": "+0.60%"
         },
         {
           "name": "미국 국채 10년",

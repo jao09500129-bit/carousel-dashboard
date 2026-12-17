@@ -1,18 +1,18 @@
 {
-  "computed_at": "2026-12-17T13:02:19.379183+09:00",
-  "score": 29,
+  "computed_at": "2026-12-17T15:02:26.121666+09:00",
+  "score": 28,
   "label": "FEAR",
   "label_kr": "불안",
   "label_emoji": "🥶",
   "components": {
-    "volatility": 12.2,
+    "volatility": 8.6,
     "divergence": 50,
     "target_up_ratio": 50,
     "publish_freq": 0.0,
     "rotation_velocity": 30
   },
   "raw": {
-    "vol_sum": 17.57,
+    "vol_sum": 18.28,
     "n_divergence": 0,
     "n_signals": 0,
     "target_up": 0,
