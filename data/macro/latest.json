@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-21T15:02:29.079447+09:00",
+  "collected_at": "2026-12-21T16:00:57.436716+09:00",
   "source": "datacenter.hankyung.com",
   "categories": {
     "major-indices": {
@@ -62,30 +62,30 @@
         {
           "name": "미국",
           "symbol": "USDKRW",
-          "close": "1,333.13",
-          "chg": "10.35",
-          "chg_pct": "-0.77%"
+          "close": "1,332.86",
+          "chg": "10.62",
+          "chg_pct": "-0.79%"
         },
         {
           "name": "유로",
           "symbol": "EURKRW",
-          "close": "1,441.77",
-          "chg": "8.77",
-          "chg_pct": "+0.61%"
+          "close": "1,423.64",
+          "chg": "9.36",
+          "chg_pct": "-0.65%"
         },
         {
           "name": "일본",
           "symbol": "JPYKRW",
-          "close": "823.79",
-          "chg": "6.33",
-          "chg_pct": "-0.76%"
+          "close": "823.34",
+          "chg": "6.78",
+          "chg_pct": "-0.82%"
         },
         {
           "name": "중국",
           "symbol": "CNYKRW",
-          "close": "198.79",
-          "chg": "1.49",
-          "chg_pct": "-0.74%"
+          "close": "198.75",
+          "chg": "1.53",
+          "chg_pct": "-0.76%"
         }
       ]
     },
