@@ -160,13 +160,14 @@ Highcharts.setOptions({
 		<span class="blind">통합검색</span>
 	</button>
 	<div class="hk-top__search__layer">
-		<form action="https://search.hankyung.com/apps.frm/search.total" method="get">
+		<form action="/search" method="get">
 			<fieldset>
+				<input type="hidden" name="tab" value="news" />
 				<legend>한국경제 통합검색</legend>
 				<div class="layer__inner">
 					<div class="search__input__wrap">
 						<div class="search__input">
-							<input type="search" name="query" placeholder="뉴스 · 종목 검색" aria-label="검색어 입력" autocomplete="off" class="inp-field" value="">
+							<input type="search" name="q" placeholder="뉴스 · 종목 검색" aria-label="검색어 입력" autocomplete="off" class="inp-field" value="">
 							<button type="button" class="btn-inp-reset" style="display: none;">
 								<span class="blind">검색어 삭제</span>
 								<i class="icon--cir-x"></i>
