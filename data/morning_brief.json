@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-22 13:02 KST",
+  "as_of": "2026-12-22 15:02 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
     "https://datacenter.hankyung.com/"
   ],
-  "headline": "S&P500, 4거래일간 6.6% 급등…'산타랠리' 가능할까",
+  "headline": "산타랠리 기대 키우나…기술주 반등에 나흘째 상승 [뉴욕증시 브리핑]",
   "us_market_snapshot": [],
   "themes": [
     {
-      "title": "S&P500, 4거래일간 6.6% 급등…'산타랠리' 가능할까",
+      "title": "산타랠리 기대 키우나…기술주 반등에 나흘째 상승 [뉴욕증시 브리핑]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612224297i"
+      "url": "https://www.hankyung.com/article/2026122241676"
     },
     {
       "title": "12% 급락하다 크게 회복한 앤트로픽…버리 \"공매도 할 때 됐다\" [김현석의 월스트리트나우]",
@@ -19,14 +19,14 @@
       "url": "https://www.hankyung.com/article/202612224110i"
     },
     {
-      "title": "커지는 산타랠리 기대…올해 나타날 가능성 따져보니",
-      "summary": "",
-      "url": "https://www.hankyung.com/article/202612213340i"
-    },
-    {
       "title": "미 의회, '대중 반도체 수출통제법' 통과…트럼프 서명만 남아",
       "summary": "",
       "url": "https://www.hankyung.com/article/2026122243025"
+    },
+    {
+      "title": "샘 올트먼의 수상한 행보…400억 들여 생존형 저택 짓는다",
+      "summary": "",
+      "url": "https://www.hankyung.com/article/2026122242717"
     }
   ],
   "today_kr_focus": [],
@@ -35,16 +35,16 @@
     "axes": [
       {
         "axis": "환율 민감 회전축",
-        "view": "USDKRW +0.44% (원화 약세). 수출주(반도체·자동차) 마진 호조 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
+        "view": "USDKRW +0.35% (원화 약세). 수출주(반도체·자동차) 마진 호조 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
         "confidence": "낮음 — 단기 변동성 큼",
         "trigger_metric": "USDKRW",
-        "trigger_value": "+0.44%"
+        "trigger_value": "+0.35%"
       }
     ],
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-22T13:02:35.217646+09:00",
+    "collected_at": "2026-12-22T15:02:26.016363+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -107,9 +107,9 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,340.16",
-            "chg": "5.86",
-            "chg_pct": "+0.44%"
+            "close": "1,338.98",
+            "chg": "4.68",
+            "chg_pct": "+0.35%"
           },
           {
             "name": "유로",
@@ -121,16 +121,16 @@
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "829.01",
-            "chg": "3.61",
-            "chg_pct": "+0.44%"
+            "close": "828.88",
+            "chg": "3.48",
+            "chg_pct": "+0.42%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "199.84",
-            "chg": "0.84",
-            "chg_pct": "+0.42%"
+            "close": "199.69",
+            "chg": "0.69",
+            "chg_pct": "+0.35%"
           }
         ]
       },
@@ -180,16 +180,16 @@
           {
             "name": "국고10년",
             "symbol": "KR10Y",
-            "close": "3.67",
-            "chg": "0.00",
-            "chg_pct": "-0.11%"
+            "close": "3.68",
+            "chg": "0.01",
+            "chg_pct": "+0.30%"
           },
           {
             "name": "국고3년",
             "symbol": "KR3Y",
-            "close": "3.54",
-            "chg": "0.00",
-            "chg_pct": "-0.06%"
+            "close": "3.52",
+            "chg": "0.02",
+            "chg_pct": "-0.56%"
           },
           {
             "name": "미국 국채 10년",
