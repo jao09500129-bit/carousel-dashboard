@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22 15:02 KST",
+  "as_of": "2026-12-22 16:01 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
@@ -35,16 +35,16 @@
     "axes": [
       {
         "axis": "환율 민감 회전축",
-        "view": "USDKRW +0.35% (원화 약세). 수출주(반도체·자동차) 마진 호조 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
+        "view": "USDKRW +0.54% (원화 약세). 수출주(반도체·자동차) 마진 호조 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
         "confidence": "낮음 — 단기 변동성 큼",
         "trigger_metric": "USDKRW",
-        "trigger_value": "+0.35%"
+        "trigger_value": "+0.54%"
       }
     ],
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-22T15:02:26.016363+09:00",
+    "collected_at": "2026-12-22T16:00:56.418104+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -107,30 +107,30 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,338.98",
-            "chg": "4.68",
-            "chg_pct": "+0.35%"
+            "close": "1,341.55",
+            "chg": "7.25",
+            "chg_pct": "+0.54%"
           },
           {
             "name": "유로",
             "symbol": "EURKRW",
-            "close": "1,426.88",
-            "chg": "3.06",
-            "chg_pct": "-0.21%"
+            "close": "1,433.03",
+            "chg": "3.09",
+            "chg_pct": "+0.22%"
           },
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "828.88",
-            "chg": "3.48",
-            "chg_pct": "+0.42%"
+            "close": "830.38",
+            "chg": "4.98",
+            "chg_pct": "+0.60%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "199.69",
-            "chg": "0.69",
-            "chg_pct": "+0.35%"
+            "close": "200.05",
+            "chg": "1.05",
+            "chg_pct": "+0.53%"
           }
         ]
       },
