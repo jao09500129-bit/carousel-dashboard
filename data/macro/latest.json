@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-22T16:00:56.418104+09:00",
+  "collected_at": "2026-12-22T23:10:57.230804+09:00",
   "source": "datacenter.hankyung.com",
   "categories": {
     "major-indices": {
@@ -29,16 +29,16 @@
         {
           "name": "NIKKEI 225",
           "symbol": "NIKKEI",
-          "close": "61,438.76",
-          "chg": "956.41",
-          "chg_pct": "+1.58%"
+          "close": "61,013.60",
+          "chg": "425.16",
+          "chg_pct": "-0.69%"
         },
         {
           "name": "대만",
           "symbol": "WEIGHT",
-          "close": "39,520.69",
-          "chg": "1,083.31",
-          "chg_pct": "+2.82%"
+          "close": "38,667.49",
+          "chg": "853.20",
+          "chg_pct": "-2.16%"
         },
         {
           "name": "독일",
@@ -50,9 +50,9 @@
         {
           "name": "홍콩",
           "symbol": "HANGSE",
-          "close": "22,214.80",
-          "chg": "208.16",
-          "chg_pct": "+0.95%"
+          "close": "22,230.68",
+          "chg": "15.88",
+          "chg_pct": "+0.07%"
         }
       ]
     },
@@ -62,30 +62,30 @@
         {
           "name": "미국",
           "symbol": "USDKRW",
-          "close": "1,341.55",
-          "chg": "7.25",
-          "chg_pct": "+0.54%"
+          "close": "1,338.38",
+          "chg": "4.08",
+          "chg_pct": "+0.31%"
         },
         {
           "name": "유로",
           "symbol": "EURKRW",
-          "close": "1,433.03",
-          "chg": "3.09",
-          "chg_pct": "+0.22%"
+          "close": "1,432.00",
+          "chg": "2.06",
+          "chg_pct": "+0.14%"
         },
         {
           "name": "일본",
           "symbol": "JPYKRW",
-          "close": "830.38",
-          "chg": "4.98",
-          "chg_pct": "+0.60%"
+          "close": "827.90",
+          "chg": "2.50",
+          "chg_pct": "+0.30%"
         },
         {
           "name": "중국",
           "symbol": "CNYKRW",
-          "close": "200.05",
-          "chg": "1.05",
-          "chg_pct": "+0.53%"
+          "close": "199.58",
+          "chg": "0.58",
+          "chg_pct": "+0.29%"
         }
       ]
     },
