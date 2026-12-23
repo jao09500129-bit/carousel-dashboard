@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23 15:02 KST",
+  "as_of": "2026-12-23 16:01 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
@@ -44,7 +44,7 @@
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-23T15:02:25.841543+09:00",
+    "collected_at": "2026-12-23T16:00:57.319419+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -107,23 +107,23 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,339.82",
-            "chg": "1.76",
-            "chg_pct": "+0.13%"
+            "close": "1,340.15",
+            "chg": "2.09",
+            "chg_pct": "+0.16%"
           },
           {
             "name": "유로",
             "symbol": "EURKRW",
-            "close": "1,429.88",
-            "chg": "3.20",
-            "chg_pct": "-0.22%"
+            "close": "1,431.23",
+            "chg": "1.85",
+            "chg_pct": "-0.13%"
           },
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "828.42",
-            "chg": "0.36",
-            "chg_pct": "+0.04%"
+            "close": "828.88",
+            "chg": "0.82",
+            "chg_pct": "+0.10%"
           },
           {
             "name": "중국",
