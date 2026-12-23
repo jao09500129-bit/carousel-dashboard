@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23 16:01 KST",
+  "as_of": "2026-12-23 23:11 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
@@ -44,7 +44,7 @@
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-23T16:00:57.319419+09:00",
+    "collected_at": "2026-12-23T23:10:53.684214+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -74,16 +74,16 @@
           {
             "name": "NIKKEI 225",
             "symbol": "NIKKEI",
-            "close": "61,013.60",
-            "chg": "425.16",
-            "chg_pct": "-0.69%"
+            "close": "60,196.63",
+            "chg": "816.97",
+            "chg_pct": "-1.34%"
           },
           {
             "name": "대만",
             "symbol": "WEIGHT",
-            "close": "38,667.49",
-            "chg": "853.20",
-            "chg_pct": "-2.16%"
+            "close": "37,271.13",
+            "chg": "1,396.36",
+            "chg_pct": "-3.61%"
           },
           {
             "name": "독일",
@@ -95,9 +95,9 @@
           {
             "name": "홍콩",
             "symbol": "HANGSE",
-            "close": "22,230.68",
-            "chg": "15.88",
-            "chg_pct": "+0.07%"
+            "close": "22,593.49",
+            "chg": "362.81",
+            "chg_pct": "+1.63%"
           }
         ]
       },
@@ -107,30 +107,30 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,340.15",
-            "chg": "2.09",
-            "chg_pct": "+0.16%"
+            "close": "1,339.55",
+            "chg": "1.49",
+            "chg_pct": "+0.11%"
           },
           {
             "name": "유로",
             "symbol": "EURKRW",
-            "close": "1,431.23",
-            "chg": "1.85",
-            "chg_pct": "-0.13%"
+            "close": "1,429.00",
+            "chg": "4.08",
+            "chg_pct": "-0.28%"
           },
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "828.88",
-            "chg": "0.82",
-            "chg_pct": "+0.10%"
+            "close": "827.65",
+            "chg": "0.41",
+            "chg_pct": "-0.05%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "199.78",
-            "chg": "0.23",
-            "chg_pct": "+0.12%"
+            "close": "199.77",
+            "chg": "0.22",
+            "chg_pct": "+0.11%"
           }
         ]
       },
@@ -180,16 +180,16 @@
           {
             "name": "국고10년",
             "symbol": "KR10Y",
-            "close": "3.68",
-            "chg": "0.03",
-            "chg_pct": "+0.77%"
+            "close": "3.66",
+            "chg": "0.01",
+            "chg_pct": "+0.25%"
           },
           {
             "name": "국고3년",
             "symbol": "KR3Y",
-            "close": "3.48",
+            "close": "3.46",
             "chg": "0.01",
-            "chg_pct": "+0.23%"
+            "chg_pct": "-0.35%"
           },
           {
             "name": "미국 국채 10년",
