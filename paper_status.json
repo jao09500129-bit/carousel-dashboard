@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T13:01:33+09:00",
+  "updated_at": "2026-12-23T15:01:32+09:00",
   "mask_policy": "level_1_safest (코드+이름+%+PnL% only)",
   "m21": {
     "regime": "DOWN_SLOW",
@@ -58,20 +58,20 @@
     "raw_text": "──────────────────────────────────────────────────\n  m26 (병렬 추적용 — 매매 X)\n──────────────────────────────────────────────────\n  Gate: ✓ 정상 (m22 trigger 미발동)\n  → m26 신호 = m21 신호 (동일)\n\n  지표 (lag1, 2026-12-22):\n    SP500_ret:  +0.66% (tau ≤ -2.70%)\n    VIX_z252:   -0.43 (tau ≥ +2.00)"
   },
   "portfolio": {
-    "total_return_pct": -19.37,
-    "cash_pct": 4.0,
+    "total_return_pct": -18.35,
+    "cash_pct": 3.9,
     "holdings": [
       {
         "code": "122630",
         "name": "KODEX 레버리지",
-        "weight_pct": 96.03,
-        "pnl_pct": 1.7
+        "weight_pct": 96.08,
+        "pnl_pct": 3.04
       }
     ],
-    "last_updated": "2026-12-23T13:01:27.320363",
+    "last_updated": "2026-12-23T15:01:26.757996",
     "since_start_days": 145,
     "annualized": {
-      "cagr_pct": -42.83,
+      "cagr_pct": -40.95,
       "n_trading_days": 97,
       "method": "(1+누적수익률)^(252/N)-1 · N=거래일 수(주말·휴장일 제외)",
       "reference_only": false
@@ -210,12 +210,12 @@
       "vol_off_pct": 19.35
     },
     "note": "m28h SHADOW — 실제 매매는 m21 그대로. 추적/평가용. SHADOW 관찰 (미채택 · 의사결정에 쓰지 않음). 채택된 알파 0 — 과거 백테스트 수치는 in-sample·미검증이라 공개하지 않는다(235차).",
-    "updated_at": "2026-12-23T13:01:35+09:00"
+    "updated_at": "2026-12-23T15:01:34+09:00"
   },
   "m30_shadow": null,
   "m37_shadow": {
     "date": "2026-12-22",
-    "updated_at": "2026-12-23T13:01:36+09:00",
+    "updated_at": "2026-12-23T15:01:35+09:00",
     "m21": {
       "wl": 2.0,
       "ws": 0.0
@@ -625,7 +625,7 @@
       },
       {
         "date": "2026-12-23",
-        "total_return_pct": -19.37
+        "total_return_pct": -18.35
       }
     ],
     "trade_history": [
@@ -2587,7 +2587,7 @@
       },
       {
         "date": "2026-12-23",
-        "drawdown_pct": -26.91
+        "drawdown_pct": -25.99
       }
     ],
     "two_curves": {
@@ -3633,7 +3633,7 @@
       ],
       "note": "두 곡선은 모집단이 다르다 — 섞어 읽지 마라. 손절 임계는 '현재 트랙' 위에서만 의미가 있다."
     },
-    "generated_at": "2026-12-23T13:01:42"
+    "generated_at": "2026-12-23T15:01:41"
   },
   "evaluation": {
     "month1_review": "2026-08-31",
@@ -3667,7 +3667,7 @@
         "daily_loss": {
           "enabled": true,
           "threshold_pct": -6.0,
-          "today_pct": 0.7,
+          "today_pct": 1.71,
           "state": "normal"
         },
         "strategy_review": {
