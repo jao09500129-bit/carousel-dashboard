@@ -1,32 +1,32 @@
 {
-  "as_of": "2026-12-22 23:11 KST",
+  "as_of": "2026-12-23 09:33 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
     "https://datacenter.hankyung.com/"
   ],
-  "headline": "산타랠리 기대 키우나…기술주 반등에 나흘째 상승 [뉴욕증시 브리핑]",
+  "headline": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑]",
   "us_market_snapshot": [],
   "themes": [
     {
-      "title": "산타랠리 기대 키우나…기술주 반등에 나흘째 상승 [뉴욕증시 브리핑]",
+      "title": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026122241676"
+      "url": "https://www.hankyung.com/article/2026122366606"
     },
     {
-      "title": "12% 급락하다 크게 회복한 앤트로픽…버리 \"공매도 할 때 됐다\" [김현석의 월스트리트나우]",
+      "title": "칩 규제? 월가 \"못 한다\"…7400 앞 숨고르기 [김현석의 월스트리트나우]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612224110i"
+      "url": "https://www.hankyung.com/article/202612236758i"
     },
     {
-      "title": "미 의회, '대중 반도체 수출통제법' 통과…트럼프 서명만 남아",
+      "title": "'우리가 몰랐던 AI가 따로 있었다?'…빅테크의 복잡한 속내",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026122243025"
+      "url": "https://www.hankyung.com/article/202612236542i"
     },
     {
-      "title": "샘 올트먼의 수상한 행보…400억 들여 생존형 저택 짓는다",
+      "title": "‘AI 온도계’ 구리…두 달 새 21% 뚝 [글로벌 머니플로우]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026122242717"
+      "url": "https://www.hankyung.com/article/2026122367675"
     }
   ],
   "today_kr_focus": [],
@@ -34,17 +34,17 @@
     "regime": "혼조 — 명확한 방향성 부족 (가설)",
     "axes": [
       {
-        "axis": "환율 민감 회전축",
-        "view": "USDKRW +0.31% (원화 약세). 수출주(반도체·자동차) 마진 호조 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
-        "confidence": "낮음 — 단기 변동성 큼",
-        "trigger_metric": "USDKRW",
-        "trigger_value": "+0.31%"
+        "axis": "관찰 대기",
+        "view": "주요 매크로 지표 모두 임계치 이하. 큰 변동 없음 — 회전축 신호 약함. 기존 포지션 유지·관찰.",
+        "confidence": "낮음 — 신호 부재",
+        "trigger_metric": "",
+        "trigger_value": ""
       }
     ],
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-22T23:10:57.230804+09:00",
+    "collected_at": "2026-12-23T09:33:16.702735+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -53,23 +53,23 @@
           {
             "name": "나스닥",
             "symbol": "NASDAQ",
-            "close": "25,017.28",
-            "chg": "129.10",
-            "chg_pct": "+0.52%"
+            "close": "24,745.98",
+            "chg": "271.30",
+            "chg_pct": "-1.08%"
           },
           {
             "name": "다우존스",
             "symbol": "DJIA",
-            "close": "49,799.83",
-            "chg": "225.20",
-            "chg_pct": "+0.45%"
+            "close": "49,781.23",
+            "chg": "18.60",
+            "chg_pct": "-0.04%"
           },
           {
             "name": "S&P 500",
             "symbol": "SP500",
-            "close": "7,349.16",
-            "chg": "47.83",
-            "chg_pct": "+0.66%"
+            "close": "7,318.07",
+            "chg": "31.09",
+            "chg_pct": "-0.42%"
           },
           {
             "name": "NIKKEI 225",
@@ -88,9 +88,9 @@
           {
             "name": "독일",
             "symbol": "DAX",
-            "close": "25,786.97",
-            "chg": "322.09",
-            "chg_pct": "+1.26%"
+            "close": "25,939.93",
+            "chg": "152.96",
+            "chg_pct": "+0.59%"
           },
           {
             "name": "홍콩",
@@ -107,30 +107,30 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,338.38",
-            "chg": "4.08",
-            "chg_pct": "+0.31%"
+            "close": "1,340.03",
+            "chg": "1.97",
+            "chg_pct": "+0.15%"
           },
           {
             "name": "유로",
             "symbol": "EURKRW",
-            "close": "1,432.00",
-            "chg": "2.06",
-            "chg_pct": "+0.14%"
+            "close": "1,434.19",
+            "chg": "1.11",
+            "chg_pct": "+0.08%"
           },
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "827.90",
-            "chg": "2.50",
-            "chg_pct": "+0.30%"
+            "close": "829.43",
+            "chg": "1.37",
+            "chg_pct": "+0.17%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "199.58",
-            "chg": "0.58",
-            "chg_pct": "+0.29%"
+            "close": "199.82",
+            "chg": "0.27",
+            "chg_pct": "+0.14%"
           }
         ]
       },
@@ -140,9 +140,9 @@
           {
             "name": "두바이유 현물",
             "symbol": "DUBAIF",
-            "close": "83.51",
-            "chg": "0.20",
-            "chg_pct": "-0.24%"
+            "close": "84.21",
+            "chg": "0.70",
+            "chg_pct": "+0.84%"
           },
           {
             "name": "니켈",
@@ -180,37 +180,37 @@
           {
             "name": "국고10년",
             "symbol": "KR10Y",
-            "close": "3.68",
-            "chg": "0.01",
-            "chg_pct": "+0.30%"
+            "close": "3.65",
+            "chg": "0.02",
+            "chg_pct": "-0.60%"
           },
           {
             "name": "국고3년",
             "symbol": "KR3Y",
-            "close": "3.52",
-            "chg": "0.02",
-            "chg_pct": "-0.56%"
+            "close": "3.48",
+            "chg": "0.07",
+            "chg_pct": "-1.86%"
           },
           {
             "name": "미국 국채 10년",
             "symbol": "US10YY",
             "close": "5.02",
-            "chg": "0.04",
-            "chg_pct": "+0.80%"
+            "chg": "0.00",
+            "chg_pct": "0.00%"
           },
           {
             "name": "미국 국채 2년",
             "symbol": "US2YY",
-            "close": "4.86",
-            "chg": "0.05",
-            "chg_pct": "+1.04%"
+            "close": "4.85",
+            "chg": "0.01",
+            "chg_pct": "-0.21%"
           },
           {
             "name": "미국 국채 30년",
             "symbol": "US30YY",
             "close": "5.41",
-            "chg": "0.04",
-            "chg_pct": "+0.74%"
+            "chg": "0.00",
+            "chg_pct": "0.00%"
           },
           {
             "name": "일본 국채 10년",

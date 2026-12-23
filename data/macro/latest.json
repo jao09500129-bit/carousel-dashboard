@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-22T23:10:57.230804+09:00",
+  "collected_at": "2026-12-23T09:33:16.702735+09:00",
   "source": "datacenter.hankyung.com",
   "categories": {
     "major-indices": {
@@ -8,23 +8,23 @@
         {
           "name": "나스닥",
           "symbol": "NASDAQ",
-          "close": "25,017.28",
-          "chg": "129.10",
-          "chg_pct": "+0.52%"
+          "close": "24,745.98",
+          "chg": "271.30",
+          "chg_pct": "-1.08%"
         },
         {
           "name": "다우존스",
           "symbol": "DJIA",
-          "close": "49,799.83",
-          "chg": "225.20",
-          "chg_pct": "+0.45%"
+          "close": "49,781.23",
+          "chg": "18.60",
+          "chg_pct": "-0.04%"
         },
         {
           "name": "S&P 500",
           "symbol": "SP500",
-          "close": "7,349.16",
-          "chg": "47.83",
-          "chg_pct": "+0.66%"
+          "close": "7,318.07",
+          "chg": "31.09",
+          "chg_pct": "-0.42%"
         },
         {
           "name": "NIKKEI 225",
@@ -43,9 +43,9 @@
         {
           "name": "독일",
           "symbol": "DAX",
-          "close": "25,786.97",
-          "chg": "322.09",
-          "chg_pct": "+1.26%"
+          "close": "25,939.93",
+          "chg": "152.96",
+          "chg_pct": "+0.59%"
         },
         {
           "name": "홍콩",
@@ -62,30 +62,30 @@
         {
           "name": "미국",
           "symbol": "USDKRW",
-          "close": "1,338.38",
-          "chg": "4.08",
-          "chg_pct": "+0.31%"
+          "close": "1,340.03",
+          "chg": "1.97",
+          "chg_pct": "+0.15%"
         },
         {
           "name": "유로",
           "symbol": "EURKRW",
-          "close": "1,432.00",
-          "chg": "2.06",
-          "chg_pct": "+0.14%"
+          "close": "1,434.19",
+          "chg": "1.11",
+          "chg_pct": "+0.08%"
         },
         {
           "name": "일본",
           "symbol": "JPYKRW",
-          "close": "827.90",
-          "chg": "2.50",
-          "chg_pct": "+0.30%"
+          "close": "829.43",
+          "chg": "1.37",
+          "chg_pct": "+0.17%"
         },
         {
           "name": "중국",
           "symbol": "CNYKRW",
-          "close": "199.58",
-          "chg": "0.58",
-          "chg_pct": "+0.29%"
+          "close": "199.82",
+          "chg": "0.27",
+          "chg_pct": "+0.14%"
         }
       ]
     },
@@ -95,9 +95,9 @@
         {
           "name": "두바이유 현물",
           "symbol": "DUBAIF",
-          "close": "83.51",
-          "chg": "0.20",
-          "chg_pct": "-0.24%"
+          "close": "84.21",
+          "chg": "0.70",
+          "chg_pct": "+0.84%"
         },
         {
           "name": "니켈",
@@ -135,37 +135,37 @@
         {
           "name": "국고10년",
           "symbol": "KR10Y",
-          "close": "3.68",
-          "chg": "0.01",
-          "chg_pct": "+0.30%"
+          "close": "3.65",
+          "chg": "0.02",
+          "chg_pct": "-0.60%"
         },
         {
           "name": "국고3년",
           "symbol": "KR3Y",
-          "close": "3.52",
-          "chg": "0.02",
-          "chg_pct": "-0.56%"
+          "close": "3.48",
+          "chg": "0.07",
+          "chg_pct": "-1.86%"
         },
         {
           "name": "미국 국채 10년",
           "symbol": "US10YY",
           "close": "5.02",
-          "chg": "0.04",
-          "chg_pct": "+0.80%"
+          "chg": "0.00",
+          "chg_pct": "0.00%"
         },
         {
           "name": "미국 국채 2년",
           "symbol": "US2YY",
-          "close": "4.86",
-          "chg": "0.05",
-          "chg_pct": "+1.04%"
+          "close": "4.85",
+          "chg": "0.01",
+          "chg_pct": "-0.21%"
         },
         {
           "name": "미국 국채 30년",
           "symbol": "US30YY",
           "close": "5.41",
-          "chg": "0.04",
-          "chg_pct": "+0.74%"
+          "chg": "0.00",
+          "chg_pct": "0.00%"
         },
         {
           "name": "일본 국채 10년",
