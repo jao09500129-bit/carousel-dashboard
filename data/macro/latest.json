@@ -1,22 +1,180 @@
 {
-  "collected_at": "2026-12-24T15:02:40.530750+09:00",
+  "collected_at": "2026-12-24T16:00:55.641109+09:00",
   "source": "datacenter.hankyung.com",
   "categories": {
     "major-indices": {
       "label": "한경 데이터센터 해외지수",
-      "items": []
+      "items": [
+        {
+          "name": "나스닥",
+          "symbol": "NASDAQ",
+          "close": "25,028.96",
+          "chg": "282.98",
+          "chg_pct": "+1.14%"
+        },
+        {
+          "name": "다우존스",
+          "symbol": "DJIA",
+          "close": "50,106.46",
+          "chg": "325.23",
+          "chg_pct": "+0.65%"
+        },
+        {
+          "name": "S&P 500",
+          "symbol": "SP500",
+          "close": "7,378.44",
+          "chg": "60.37",
+          "chg_pct": "+0.82%"
+        },
+        {
+          "name": "NIKKEI 225",
+          "symbol": "NIKKEI",
+          "close": "60,196.63",
+          "chg": "816.97",
+          "chg_pct": "-1.34%"
+        },
+        {
+          "name": "대만",
+          "symbol": "WEIGHT",
+          "close": "37,271.13",
+          "chg": "1,396.36",
+          "chg_pct": "-3.61%"
+        },
+        {
+          "name": "독일",
+          "symbol": "DAX",
+          "close": "26,305.62",
+          "chg": "365.69",
+          "chg_pct": "+1.41%"
+        },
+        {
+          "name": "홍콩",
+          "symbol": "HANGSE",
+          "close": "22,593.49",
+          "chg": "362.81",
+          "chg_pct": "+1.63%"
+        }
+      ]
     },
     "currencies": {
       "label": "한경 데이터센터 외환",
-      "items": []
+      "items": [
+        {
+          "name": "미국",
+          "symbol": "USDKRW",
+          "close": "1,336.84",
+          "chg": "2.90",
+          "chg_pct": "-0.22%"
+        },
+        {
+          "name": "유로",
+          "symbol": "EURKRW",
+          "close": "1,428.19",
+          "chg": "0.44",
+          "chg_pct": "-0.03%"
+        },
+        {
+          "name": "일본",
+          "symbol": "JPYKRW",
+          "close": "825.91",
+          "chg": "1.49",
+          "chg_pct": "-0.18%"
+        },
+        {
+          "name": "중국",
+          "symbol": "CNYKRW",
+          "close": "199.37",
+          "chg": "0.39",
+          "chg_pct": "-0.20%"
+        }
+      ]
     },
     "commodities": {
       "label": "한경 데이터센터 원자재",
-      "items": []
+      "items": [
+        {
+          "name": "두바이유 현물",
+          "symbol": "DUBAIF",
+          "close": "84.51",
+          "chg": "0.30",
+          "chg_pct": "+0.36%"
+        },
+        {
+          "name": "니켈",
+          "symbol": "LMENIC",
+          "close": "14,740.00",
+          "chg": "30.00",
+          "chg_pct": "-0.20%"
+        },
+        {
+          "name": "알루미늄 H/G 캐시",
+          "symbol": "LMEALC",
+          "close": "2,770.00",
+          "chg": "10.00",
+          "chg_pct": "-0.36%"
+        },
+        {
+          "name": "전기동",
+          "symbol": "LMECOC",
+          "close": "11,843.00",
+          "chg": "15.00",
+          "chg_pct": "-0.13%"
+        },
+        {
+          "name": "전기동 3M",
+          "symbol": "LMECOF",
+          "close": "11,911.00",
+          "chg": "1.00",
+          "chg_pct": "+0.01%"
+        }
+      ]
     },
     "rates-bonds": {
       "label": "한경 데이터센터 채권금리",
-      "items": []
+      "items": [
+        {
+          "name": "국고10년",
+          "symbol": "KR10Y",
+          "close": "3.66",
+          "chg": "0.01",
+          "chg_pct": "+0.25%"
+        },
+        {
+          "name": "국고3년",
+          "symbol": "KR3Y",
+          "close": "3.46",
+          "chg": "0.01",
+          "chg_pct": "-0.35%"
+        },
+        {
+          "name": "미국 국채 10년",
+          "symbol": "US10YY",
+          "close": "5.03",
+          "chg": "0.01",
+          "chg_pct": "+0.20%"
+        },
+        {
+          "name": "미국 국채 2년",
+          "symbol": "US2YY",
+          "close": "4.86",
+          "chg": "0.01",
+          "chg_pct": "+0.21%"
+        },
+        {
+          "name": "미국 국채 30년",
+          "symbol": "US30YY",
+          "close": "5.42",
+          "chg": "0.01",
+          "chg_pct": "+0.18%"
+        },
+        {
+          "name": "일본 국채 10년",
+          "symbol": "JP10YY",
+          "close": "2.77",
+          "chg": "0.02",
+          "chg_pct": "+0.73%"
+        }
+      ]
     }
   }
 }
