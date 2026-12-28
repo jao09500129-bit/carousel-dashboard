@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28 16:01 KST",
+  "as_of": "2026-12-28 23:11 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
@@ -34,17 +34,17 @@
     "regime": "혼조 — 명확한 방향성 부족 (가설)",
     "axes": [
       {
-        "axis": "관찰 대기",
-        "view": "주요 매크로 지표 모두 임계치 이하. 큰 변동 없음 — 회전축 신호 약함. 기존 포지션 유지·관찰.",
-        "confidence": "낮음 — 신호 부재",
-        "trigger_metric": "",
-        "trigger_value": ""
+        "axis": "환율 민감 회전축",
+        "view": "USDKRW +0.47% (원화 약세). 수출주(반도체·자동차) 마진 호조 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
+        "confidence": "낮음 — 단기 변동성 큼",
+        "trigger_metric": "USDKRW",
+        "trigger_value": "+0.47%"
       }
     ],
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-28T16:01:00.436891+09:00",
+    "collected_at": "2026-12-28T23:11:00.598849+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -74,16 +74,16 @@
           {
             "name": "NIKKEI 225",
             "symbol": "NIKKEI",
-            "close": "60,245.04",
-            "chg": "370.35",
-            "chg_pct": "-0.61%"
+            "close": "59,947.27",
+            "chg": "297.77",
+            "chg_pct": "-0.49%"
           },
           {
             "name": "대만",
             "symbol": "WEIGHT",
-            "close": "38,040.02",
-            "chg": "768.89",
-            "chg_pct": "+2.06%"
+            "close": "37,870.34",
+            "chg": "169.68",
+            "chg_pct": "-0.45%"
           },
           {
             "name": "독일",
@@ -95,9 +95,9 @@
           {
             "name": "홍콩",
             "symbol": "HANGSE",
-            "close": "22,697.41",
-            "chg": "103.92",
-            "chg_pct": "+0.46%"
+            "close": "22,383.55",
+            "chg": "313.86",
+            "chg_pct": "-1.38%"
           }
         ]
       },
@@ -107,30 +107,30 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,335.65",
-            "chg": "2.44",
-            "chg_pct": "+0.18%"
+            "close": "1,339.50",
+            "chg": "6.29",
+            "chg_pct": "+0.47%"
           },
           {
             "name": "유로",
             "symbol": "EURKRW",
-            "close": "1,428.44",
-            "chg": "0.40",
-            "chg_pct": "-0.03%"
+            "close": "1,430.27",
+            "chg": "1.43",
+            "chg_pct": "+0.10%"
           },
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "821.64",
-            "chg": "1.93",
-            "chg_pct": "-0.23%"
+            "close": "823.55",
+            "chg": "0.02",
+            "chg_pct": "-0.00%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "199.19",
-            "chg": "0.39",
-            "chg_pct": "+0.20%"
+            "close": "199.74",
+            "chg": "0.94",
+            "chg_pct": "+0.47%"
           }
         ]
       },
@@ -180,16 +180,16 @@
           {
             "name": "국고10년",
             "symbol": "KR10Y",
-            "close": "3.64",
-            "chg": "0.00",
-            "chg_pct": "-0.11%"
+            "close": "3.63",
+            "chg": "0.02",
+            "chg_pct": "-0.41%"
           },
           {
             "name": "국고3년",
             "symbol": "KR3Y",
-            "close": "3.46",
+            "close": "3.47",
             "chg": "0.01",
-            "chg_pct": "+0.23%"
+            "chg_pct": "+0.41%"
           },
           {
             "name": "미국 국채 10년",
