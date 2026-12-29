@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29 13:47 KST",
+  "as_of": "2026-12-29 15:02 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
@@ -35,16 +35,16 @@
     "axes": [
       {
         "axis": "환율 민감 회전축",
-        "view": "USDKRW -0.59% (원화 강세). 내수주 / 외국인 수급 우호 가능 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
+        "view": "USDKRW -0.68% (원화 강세). 내수주 / 외국인 수급 우호 가능 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
         "confidence": "낮음 — 단기 변동성 큼",
         "trigger_metric": "USDKRW",
-        "trigger_value": "-0.59%"
+        "trigger_value": "-0.68%"
       }
     ],
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-29T13:47:01.156424+09:00",
+    "collected_at": "2026-12-29T15:02:32.782810+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -107,9 +107,9 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,331.33",
-            "chg": "7.89",
-            "chg_pct": "-0.59%"
+            "close": "1,330.05",
+            "chg": "9.17",
+            "chg_pct": "-0.68%"
           },
           {
             "name": "유로",
@@ -121,16 +121,16 @@
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "818.49",
-            "chg": "4.92",
-            "chg_pct": "-0.60%"
+            "close": "817.17",
+            "chg": "6.24",
+            "chg_pct": "-0.76%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "198.51",
-            "chg": "1.19",
-            "chg_pct": "-0.60%"
+            "close": "198.31",
+            "chg": "1.39",
+            "chg_pct": "-0.70%"
           }
         ]
       },
@@ -180,16 +180,16 @@
           {
             "name": "국고10년",
             "symbol": "KR10Y",
-            "close": "3.63",
-            "chg": "0.02",
-            "chg_pct": "-0.41%"
+            "close": "3.68",
+            "chg": "0.05",
+            "chg_pct": "+1.35%"
           },
           {
             "name": "국고3년",
             "symbol": "KR3Y",
-            "close": "3.47",
-            "chg": "0.01",
-            "chg_pct": "+0.41%"
+            "close": "3.51",
+            "chg": "0.04",
+            "chg_pct": "+1.04%"
           },
           {
             "name": "미국 국채 10년",
