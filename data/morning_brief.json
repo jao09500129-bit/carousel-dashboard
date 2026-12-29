@@ -1,32 +1,32 @@
 {
-  "as_of": "2026-12-28 23:11 KST",
+  "as_of": "2026-12-29 09:33 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
     "https://datacenter.hankyung.com/"
   ],
-  "headline": "\"AI 투자 늘어도 줄어도 돈 번다\"…월가가 꼽은 내년 주도주",
+  "headline": "美 쿠바 공습·대중 반도체 규제에 기술주 약세…나스닥 0.38%↓ [뉴욕증시 브리핑]",
   "us_market_snapshot": [],
   "themes": [
     {
-      "title": "\"AI 투자 늘어도 줄어도 돈 번다\"…월가가 꼽은 내년 주도주",
+      "title": "美 쿠바 공습·대중 반도체 규제에 기술주 약세…나스닥 0.38%↓ [뉴욕증시 브리핑]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612273876i"
+      "url": "https://www.hankyung.com/article/2026122971546"
     },
     {
-      "title": "트럼프 \"수출통제법 서명\"…반도체 주춤했지만, 산타 랠리는 지속 [김현석의 월스트리트나우]",
+      "title": "쿠바 사태, 하루로 끝?…후반 회복세, 메모리만 소외된 이유 [김현석의 월스트리트나우]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612251783i"
+      "url": "https://www.hankyung.com/article/202612297152i"
     },
     {
-      "title": "산타랠리 기대감 지속…상승세 뒤 숨은 변수는[월가 백브리핑]",
+      "title": "“엔비디아 말고 이것”…월가가 찍은 내년 주도주는",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612251691i"
+      "url": "https://www.hankyung.com/article/202612297343i"
     },
     {
-      "title": "‘빅쇼트’ 버리, 브로드컴 샀다…“엔비디아 시대 저물면 최대 수혜”[월가 업&다운]",
+      "title": "CXMT 中군사기업 명단서 제외, 쿠바 공습…반도체주 약세[월가 업&다운]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612251664i"
+      "url": "https://www.hankyung.com/article/202612297135i"
     }
   ],
   "today_kr_focus": [],
@@ -34,17 +34,17 @@
     "regime": "혼조 — 명확한 방향성 부족 (가설)",
     "axes": [
       {
-        "axis": "환율 민감 회전축",
-        "view": "USDKRW +0.47% (원화 약세). 수출주(반도체·자동차) 마진 호조 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
-        "confidence": "낮음 — 단기 변동성 큼",
-        "trigger_metric": "USDKRW",
-        "trigger_value": "+0.47%"
+        "axis": "관찰 대기",
+        "view": "주요 매크로 지표 모두 임계치 이하. 큰 변동 없음 — 회전축 신호 약함. 기존 포지션 유지·관찰.",
+        "confidence": "낮음 — 신호 부재",
+        "trigger_metric": "",
+        "trigger_value": ""
       }
     ],
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-28T23:11:00.598849+09:00",
+    "collected_at": "2026-12-29T09:33:27.977375+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -53,23 +53,23 @@
           {
             "name": "나스닥",
             "symbol": "NASDAQ",
-            "close": "25,187.15",
-            "chg": "158.19",
-            "chg_pct": "+0.63%"
+            "close": "25,090.63",
+            "chg": "96.52",
+            "chg_pct": "-0.38%"
           },
           {
             "name": "다우존스",
             "symbol": "DJIA",
-            "close": "50,539.15",
-            "chg": "432.69",
-            "chg_pct": "+0.86%"
+            "close": "50,481.92",
+            "chg": "57.23",
+            "chg_pct": "-0.11%"
           },
           {
             "name": "S&P 500",
             "symbol": "SP500",
-            "close": "7,430.93",
-            "chg": "52.49",
-            "chg_pct": "+0.71%"
+            "close": "7,418.97",
+            "chg": "11.96",
+            "chg_pct": "-0.16%"
           },
           {
             "name": "NIKKEI 225",
@@ -88,9 +88,9 @@
           {
             "name": "독일",
             "symbol": "DAX",
-            "close": "26,305.62",
-            "chg": "365.69",
-            "chg_pct": "+1.41%"
+            "close": "26,454.58",
+            "chg": "148.96",
+            "chg_pct": "+0.57%"
           },
           {
             "name": "홍콩",
@@ -107,30 +107,30 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,339.50",
-            "chg": "6.29",
-            "chg_pct": "+0.47%"
+            "close": "1,336.57",
+            "chg": "2.65",
+            "chg_pct": "-0.20%"
           },
           {
             "name": "유로",
             "symbol": "EURKRW",
-            "close": "1,430.27",
-            "chg": "1.43",
-            "chg_pct": "+0.10%"
+            "close": "1,427.94",
+            "chg": "1.31",
+            "chg_pct": "-0.09%"
           },
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "823.55",
-            "chg": "0.02",
-            "chg_pct": "-0.00%"
+            "close": "822.15",
+            "chg": "1.26",
+            "chg_pct": "-0.15%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "199.74",
-            "chg": "0.94",
-            "chg_pct": "+0.47%"
+            "close": "199.33",
+            "chg": "0.37",
+            "chg_pct": "-0.19%"
           }
         ]
       },
@@ -140,9 +140,9 @@
           {
             "name": "두바이유 현물",
             "symbol": "DUBAIF",
-            "close": "81.80",
-            "chg": "2.71",
-            "chg_pct": "-3.21%"
+            "close": "83.24",
+            "chg": "1.44",
+            "chg_pct": "+1.76%"
           },
           {
             "name": "니켈",
@@ -195,20 +195,20 @@
             "name": "미국 국채 10년",
             "symbol": "US10YY",
             "close": "5.04",
-            "chg": "0.01",
-            "chg_pct": "+0.20%"
+            "chg": "0.00",
+            "chg_pct": "0.00%"
           },
           {
             "name": "미국 국채 2년",
             "symbol": "US2YY",
             "close": "4.85",
-            "chg": "0.01",
-            "chg_pct": "-0.21%"
+            "chg": "0.00",
+            "chg_pct": "0.00%"
           },
           {
             "name": "미국 국채 30년",
             "symbol": "US30YY",
-            "close": "5.43",
+            "close": "5.44",
             "chg": "0.01",
             "chg_pct": "+0.18%"
           },
