@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-30 11:02 KST",
+  "as_of": "2026-12-30 12:36 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
     "https://datacenter.hankyung.com/"
   ],
-  "headline": "AI 규제·금리 상승에 일제 하락…반도체지수 1.94%↓ [뉴욕증시 브리핑]",
+  "headline": "트럼프의 쿠바 승부수… 얻으려는 것은 따로 있다?[박신영의 월가 아나토미]",
   "us_market_snapshot": [],
   "themes": [
     {
-      "title": "AI 규제·금리 상승에 일제 하락…반도체지수 1.94%↓ [뉴욕증시 브리핑]",
+      "title": "트럼프의 쿠바 승부수… 얻으려는 것은 따로 있다?[박신영의 월가 아나토미]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026123097136"
+      "url": "https://www.hankyung.com/article/202612300643i"
     },
     {
       "title": "7일 연속 떨어진 마이크론 …'골드만의 거인' 토니 P가 보는 2027년 [김현석의 월스트리트나우]",
@@ -35,16 +35,16 @@
     "axes": [
       {
         "axis": "환율 민감 회전축",
-        "view": "USDKRW +0.36% (원화 약세). 수출주(반도체·자동차) 마진 호조 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
+        "view": "USDKRW +0.30% (원화 약세). 수출주(반도체·자동차) 마진 호조 — 단 단일 일자 변동은 노이즈 가능, 추세 확인 후 회전 검토.",
         "confidence": "낮음 — 단기 변동성 큼",
         "trigger_metric": "USDKRW",
-        "trigger_value": "+0.36%"
+        "trigger_value": "+0.30%"
       }
     ],
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-30T11:02:31.643653+09:00",
+    "collected_at": "2026-12-30T12:35:50.279672+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -107,30 +107,30 @@
           {
             "name": "미국",
             "symbol": "USDKRW",
-            "close": "1,336.81",
-            "chg": "4.84",
-            "chg_pct": "+0.36%"
+            "close": "1,336.01",
+            "chg": "4.04",
+            "chg_pct": "+0.30%"
           },
           {
             "name": "유로",
             "symbol": "EURKRW",
-            "close": "1,420.46",
-            "chg": "0.24",
-            "chg_pct": "-0.02%"
+            "close": "1,420.00",
+            "chg": "0.70",
+            "chg_pct": "-0.05%"
           },
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "821.55",
-            "chg": "2.80",
-            "chg_pct": "+0.34%"
+            "close": "820.76",
+            "chg": "2.01",
+            "chg_pct": "+0.25%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "199.37",
-            "chg": "0.72",
-            "chg_pct": "+0.36%"
+            "close": "199.22",
+            "chg": "0.57",
+            "chg_pct": "+0.29%"
           }
         ]
       },
