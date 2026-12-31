@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-31T09:33:19.707707+09:00",
+  "collected_at": "2026-12-31T11:02:17.954545+09:00",
   "source": "datacenter.hankyung.com",
   "categories": {
     "major-indices": {
@@ -62,29 +62,29 @@
         {
           "name": "미국",
           "symbol": "USDKRW",
-          "close": "1,332.98",
-          "chg": "0.79",
-          "chg_pct": "-0.06%"
+          "close": "1,332.80",
+          "chg": "0.97",
+          "chg_pct": "-0.07%"
         },
         {
           "name": "유로",
           "symbol": "EURKRW",
-          "close": "1,412.33",
-          "chg": "3.69",
-          "chg_pct": "-0.26%"
+          "close": "1,411.76",
+          "chg": "4.26",
+          "chg_pct": "-0.30%"
         },
         {
           "name": "일본",
           "symbol": "JPYKRW",
-          "close": "821.01",
-          "chg": "0.95",
-          "chg_pct": "-0.12%"
+          "close": "821.02",
+          "chg": "0.94",
+          "chg_pct": "-0.11%"
         },
         {
           "name": "중국",
           "symbol": "CNYKRW",
-          "close": "198.79",
-          "chg": "0.13",
+          "close": "198.78",
+          "chg": "0.14",
           "chg_pct": "-0.07%"
         }
       ]
@@ -102,30 +102,30 @@
         {
           "name": "니켈",
           "symbol": "LMENIC",
-          "close": "14,625.00",
-          "chg": "180.00",
-          "chg_pct": "-1.22%"
+          "close": "14,395.00",
+          "chg": "230.00",
+          "chg_pct": "-1.57%"
         },
         {
           "name": "알루미늄 H/G 캐시",
           "symbol": "LMEALC",
-          "close": "2,560.00",
-          "chg": "97.00",
-          "chg_pct": "-3.65%"
+          "close": "2,538.00",
+          "chg": "22.00",
+          "chg_pct": "-0.86%"
         },
         {
           "name": "전기동",
           "symbol": "LMECOC",
-          "close": "11,926.00",
-          "chg": "20.00",
-          "chg_pct": "-0.17%"
+          "close": "11,985.00",
+          "chg": "59.00",
+          "chg_pct": "+0.49%"
         },
         {
           "name": "전기동 3M",
           "symbol": "LMECOF",
-          "close": "11,995.00",
-          "chg": "5.00",
-          "chg_pct": "-0.04%"
+          "close": "12,016.50",
+          "chg": "21.50",
+          "chg_pct": "+0.18%"
         }
       ]
     },
