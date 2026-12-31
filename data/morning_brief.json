@@ -1,37 +1,37 @@
 {
-  "as_of": "2026-12-30 23:11 KST",
+  "as_of": "2026-12-31 09:33 KST",
   "sources": [
     "https://www.hankyung.com/koreamarket/news/all-news",
     "https://www.hankyung.com/globalmarket",
     "https://datacenter.hankyung.com/"
   ],
-  "headline": "트럼프의 쿠바 승부수… 얻으려는 것은 따로 있다?[박신영의 월가 아나토미]",
+  "headline": "긴축 우려에 사흘째 하락…다우 5만선 붕괴 [뉴욕증시 브리핑]",
   "us_market_snapshot": [],
   "themes": [
     {
-      "title": "트럼프의 쿠바 승부수… 얻으려는 것은 따로 있다?[박신영의 월가 아나토미]",
+      "title": "긴축 우려에 사흘째 하락…다우 5만선 붕괴 [뉴욕증시 브리핑]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612300643i"
+      "url": "https://www.hankyung.com/article/2026123124706"
     },
     {
-      "title": "7일 연속 떨어진 마이크론 …'골드만의 거인' 토니 P가 보는 2027년 [김현석의 월스트리트나우]",
+      "title": "그록은 훔쳤나, 안 훔쳤나…S&P, 또다시 바닥 테스트? [김현석의 월스트리트나우]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612309871i"
+      "url": "https://www.hankyung.com/article/202612312437i"
     },
     {
-      "title": "구글도 뚫렸다…'제미나이 4' 코드 유출에 FBI 수사 착수",
+      "title": "전쟁·Fed 변화·AI 사이클…세계 증시 3대 변수 분석 [골드만삭스]",
       "summary": "",
-      "url": "https://www.hankyung.com/article/2026123097197"
+      "url": "https://www.hankyung.com/article/202612252290i"
     },
     {
-      "title": "민주당 상·하원 장악했지만…'트럼프 전쟁' 막기 힘든 이유",
+      "title": "날로 대담해지는 '데이터 납치·감금'…\"해킹 공포에 보안株 뜬다\"",
       "summary": "",
-      "url": "https://www.hankyung.com/article/202612309759i"
+      "url": "https://www.hankyung.com/article/2026123125526"
     }
   ],
   "today_kr_focus": [],
   "carousel_implications": {
-    "regime": "혼조 — 명확한 방향성 부족 (가설)",
+    "regime": "美 증시 조정 — 위험회피 분위기 (가설)",
     "axes": [
       {
         "axis": "관찰 대기",
@@ -44,7 +44,7 @@
     "note": "★ 모든 함의는 미검증 가설. 백테스트 alpha 확인 전 매매 직접 사용 금지."
   },
   "macro": {
-    "collected_at": "2026-12-30T23:10:56.351354+09:00",
+    "collected_at": "2026-12-31T09:33:19.707707+09:00",
     "source": "datacenter.hankyung.com",
     "categories": {
       "major-indices": {
@@ -53,23 +53,23 @@
           {
             "name": "나스닥",
             "symbol": "NASDAQ",
-            "close": "24,936.33",
-            "chg": "154.30",
-            "chg_pct": "-0.61%"
+            "close": "24,729.82",
+            "chg": "206.51",
+            "chg_pct": "-0.83%"
           },
           {
             "name": "다우존스",
             "symbol": "DJIA",
-            "close": "50,455.94",
-            "chg": "25.98",
-            "chg_pct": "-0.05%"
+            "close": "49,962.51",
+            "chg": "493.43",
+            "chg_pct": "-0.98%"
           },
           {
             "name": "S&P 500",
             "symbol": "SP500",
-            "close": "7,393.40",
-            "chg": "25.57",
-            "chg_pct": "-0.34%"
+            "close": "7,331.44",
+            "chg": "61.96",
+            "chg_pct": "-0.84%"
           },
           {
             "name": "NIKKEI 225",
@@ -88,9 +88,9 @@
           {
             "name": "독일",
             "symbol": "DAX",
-            "close": "26,493.64",
-            "chg": "39.06",
-            "chg_pct": "+0.15%"
+            "close": "26,585.06",
+            "chg": "91.42",
+            "chg_pct": "+0.35%"
           },
           {
             "name": "홍콩",
@@ -108,29 +108,29 @@
             "name": "미국",
             "symbol": "USDKRW",
             "close": "1,332.98",
-            "chg": "1.01",
-            "chg_pct": "+0.08%"
+            "chg": "0.79",
+            "chg_pct": "-0.06%"
           },
           {
             "name": "유로",
             "symbol": "EURKRW",
-            "close": "1,414.60",
-            "chg": "6.10",
-            "chg_pct": "-0.43%"
+            "close": "1,412.33",
+            "chg": "3.69",
+            "chg_pct": "-0.26%"
           },
           {
             "name": "일본",
             "symbol": "JPYKRW",
-            "close": "820.76",
-            "chg": "2.01",
-            "chg_pct": "+0.25%"
+            "close": "821.01",
+            "chg": "0.95",
+            "chg_pct": "-0.12%"
           },
           {
             "name": "중국",
             "symbol": "CNYKRW",
-            "close": "198.77",
-            "chg": "0.12",
-            "chg_pct": "+0.06%"
+            "close": "198.79",
+            "chg": "0.13",
+            "chg_pct": "-0.07%"
           }
         ]
       },
@@ -140,9 +140,9 @@
           {
             "name": "두바이유 현물",
             "symbol": "DUBAIF",
-            "close": "82.64",
-            "chg": "0.60",
-            "chg_pct": "-0.72%"
+            "close": "78.90",
+            "chg": "3.74",
+            "chg_pct": "-4.53%"
           },
           {
             "name": "니켈",
@@ -194,23 +194,23 @@
           {
             "name": "미국 국채 10년",
             "symbol": "US10YY",
-            "close": "5.07",
-            "chg": "0.03",
-            "chg_pct": "+0.60%"
+            "close": "5.06",
+            "chg": "0.01",
+            "chg_pct": "-0.20%"
           },
           {
             "name": "미국 국채 2년",
             "symbol": "US2YY",
-            "close": "4.85",
-            "chg": "0.00",
-            "chg_pct": "0.00%"
+            "close": "4.83",
+            "chg": "0.02",
+            "chg_pct": "-0.41%"
           },
           {
             "name": "미국 국채 30년",
             "symbol": "US30YY",
-            "close": "5.46",
-            "chg": "0.02",
-            "chg_pct": "+0.37%"
+            "close": "5.47",
+            "chg": "0.01",
+            "chg_pct": "+0.18%"
           },
           {
             "name": "일본 국채 10년",
