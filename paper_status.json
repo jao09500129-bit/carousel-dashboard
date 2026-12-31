@@ -1,39 +1,21 @@
 {
-  "date": "2026-12-30",
-  "updated_at": "2026-12-30T23:10:02+09:00",
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31T09:32:26+09:00",
   "mask_policy": "level_1_safest (코드+이름+%+PnL% only)",
   "m21": {
     "regime": "BOTTOM_STALL",
     "hmm": "BULL",
-    "wl_after_all": 2.46,
+    "wl_after_all": 0.0,
     "weights_pct": {
       "069500": 0.0,
-      "122630": 100.0,
+      "122630": 0.0,
       "114800": 0.0,
       "252670": 0.0
     },
     "weight_changes": [],
-    "decision_kr": "KODEX 레버리지 100%",
-    "daily_ret_pct": 1.979,
+    "decision_kr": "전 종목 비중 0% — 현금 보유",
+    "daily_ret_pct": 0.0,
     "recent_timeline": [
-      {
-        "date": "2026-12-18",
-        "regime": "DOWN_SLOW",
-        "w_122630": 100.0,
-        "daily_ret_pct": -0.527
-      },
-      {
-        "date": "2026-12-21",
-        "regime": "DOWN_SLOW",
-        "w_122630": 100.0,
-        "daily_ret_pct": 6.108
-      },
-      {
-        "date": "2026-12-22",
-        "regime": "DOWN_SLOW",
-        "w_122630": 100.0,
-        "daily_ret_pct": -5.501
-      },
       {
         "date": "2026-12-23",
         "regime": "BOTTOM_STALL",
@@ -45,17 +27,35 @@
         "regime": "BOTTOM_STALL",
         "w_122630": 100.0,
         "daily_ret_pct": 1.979
+      },
+      {
+        "date": "2026-12-28",
+        "regime": "BOTTOM_STALL",
+        "w_122630": 0.0,
+        "daily_ret_pct": -4.776
+      },
+      {
+        "date": "2026-12-29",
+        "regime": "BOTTOM_STALL",
+        "w_122630": 0.0,
+        "daily_ret_pct": -0.065
+      },
+      {
+        "date": "2026-12-30",
+        "regime": "BOTTOM_STALL",
+        "w_122630": 0.0,
+        "daily_ret_pct": 0.0
       }
     ]
   },
   "m26": {
     "gate_active": false,
     "status_kr": "정상 (m21 그대로 운영)",
-    "sp500_ret_pct": -0.16,
-    "vix_z252": -0.85,
+    "sp500_ret_pct": -0.34,
+    "vix_z252": -0.82,
     "sp500_threshold_pct": -2.7,
     "vix_z_threshold": 2.0,
-    "raw_text": "──────────────────────────────────────────────────\n  m26 (병렬 추적용 — 매매 X)\n──────────────────────────────────────────────────\n  Gate: ✓ 정상 (m22 trigger 미발동)\n  → m26 신호 = m21 신호 (동일)\n\n  지표 (lag1, 2026-12-29):\n    SP500_ret:  -0.16% (tau ≤ -2.70%)\n    VIX_z252:   -0.85 (tau ≥ +2.00)"
+    "raw_text": "──────────────────────────────────────────────────\n  m26 (병렬 추적용 — 매매 X)\n──────────────────────────────────────────────────\n  Gate: ✓ 정상 (m22 trigger 미발동)\n  → m26 신호 = m21 신호 (동일)\n\n  지표 (lag1, 2026-12-30):\n    SP500_ret:  -0.34% (tau ≤ -2.70%)\n    VIX_z252:   -0.82 (tau ≥ +2.00)"
   },
   "portfolio": {
     "total_return_pct": -19.48,
@@ -68,8 +68,8 @@
         "pnl_pct": 1.12
       }
     ],
-    "last_updated": "2026-12-30T16:00:02.905336",
-    "since_start_days": 152,
+    "last_updated": "2026-12-31T09:32:23.263666",
+    "since_start_days": 153,
     "annualized": {
       "cagr_pct": -41.45,
       "n_trading_days": 102,
@@ -82,7 +82,7 @@
     "actions": []
   },
   "m28h_shadow": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "regime": "BOTTOM_STALL",
     "hmm": "BULL",
     "m21": {
@@ -111,15 +111,6 @@
       "diverged": false
     },
     "recent_10d": [
-      {
-        "date": "2026-12-15",
-        "m21_wl": 1.501,
-        "m21_ws": 0.0,
-        "m28h_wl": 1.6162,
-        "m28h_ws": 0.0,
-        "gated": true,
-        "vol_off": false
-      },
       {
         "date": "2026-12-16",
         "m21_wl": 1.0293,
@@ -200,22 +191,31 @@
         "m28h_ws": 0.0,
         "gated": true,
         "vol_off": false
+      },
+      {
+        "date": "2026-12-30",
+        "m21_wl": 0.0,
+        "m21_ws": 0.0,
+        "m28h_wl": 0.0,
+        "m28h_ws": 0.0,
+        "gated": true,
+        "vol_off": false
       }
     ],
     "history_summary": {
-      "total_days": 4148,
-      "gated_days": 2844,
+      "total_days": 4149,
+      "gated_days": 2845,
       "vol_off_days": 802,
-      "gated_pct": 68.56,
+      "gated_pct": 68.57,
       "vol_off_pct": 19.33
     },
     "note": "m28h SHADOW — 실제 매매는 m21 그대로. 추적/평가용. SHADOW 관찰 (미채택 · 의사결정에 쓰지 않음). 채택된 알파 0 — 과거 백테스트 수치는 in-sample·미검증이라 공개하지 않는다(235차).",
-    "updated_at": "2026-12-30T23:10:05+09:00"
+    "updated_at": "2026-12-31T09:32:28+09:00"
   },
   "m30_shadow": null,
   "m37_shadow": {
-    "date": "2026-12-29",
-    "updated_at": "2026-12-30T23:10:06+09:00",
+    "date": "2026-12-30",
+    "updated_at": "2026-12-31T09:32:29+09:00",
     "m21": {
       "wl": 0.0,
       "ws": 0.0
@@ -232,7 +232,7 @@
       "diverged_from_m21": false
     },
     "history_summary": {
-      "total_days": 4148,
+      "total_days": 4149,
       "m26_active_days": 32,
       "m37_strong_days": 16,
       "m37_normal_days": 16,
@@ -2261,6 +2261,13 @@
         "action_short": "⏸ HOLD",
         "return_pct": -19.48,
         "memo": "KIS API 자동 갱신 [자동갱신 12-30 15:40]"
+      },
+      {
+        "date": "2026-12-31",
+        "track": 2,
+        "action_short": "⏸ HOLD",
+        "return_pct": -19.48,
+        "memo": "KIS API 자동 갱신 [자동갱신 12-31 09:10]"
       }
     ],
     "track_start": "2026-07-31",
@@ -2269,7 +2276,7 @@
       "buy_count": 44,
       "sell_count": 42,
       "stop_loss_count": 10,
-      "hold_days": 161,
+      "hold_days": 162,
       "peak_return_pct": 54.52,
       "peak_date": "2026-06-01 (월)"
     },
@@ -3746,7 +3753,7 @@
       ],
       "note": "두 곡선은 모집단이 다르다 — 섞어 읽지 마라. 손절 임계는 '현재 트랙' 위에서만 의미가 있다."
     },
-    "generated_at": "2026-12-30T23:10:12"
+    "generated_at": "2026-12-31T09:32:34"
   },
   "evaluation": {
     "month1_review": "2026-08-31",
@@ -3756,20 +3763,20 @@
   "_note": "★ 모든 수치는 비율(%)·라벨만. KRW 절대금액·주수·계좌·API key 일체 마스킹됨. 회전목마 paper trading R&D 진행 중.",
   "risk_panel": {
     "version": "r26-1",
-    "asof_date": "2026-12-30",
+    "asof_date": "2026-12-31",
     "note": "% · 일수만. 금액·수량 없음. 일일 칸에는 누적 수익을 두지 않는다(E464 §6).",
     "daily": {
-      "asof_date": "2026-12-29",
-      "drawdown_pct": -20.7,
-      "days_underwater": 39,
+      "asof_date": "2026-12-30",
+      "drawdown_pct": -23.17,
+      "days_underwater": 40,
       "peak_date": "2026-11-02",
       "track_start": "2026-11-01",
-      "track_days": 40,
+      "track_days": 41,
       "limits": {
         "kill_switch": {
           "enabled": true,
           "threshold_pct": -30.0,
-          "distance_pp": 9.3,
+          "distance_pp": 6.83,
           "state": "normal"
         },
         "dd_warn": {
@@ -3780,25 +3787,25 @@
         "daily_loss": {
           "enabled": true,
           "threshold_pct": -6.0,
-          "today_pct": -2.84,
-          "state": "normal"
+          "today_pct": null,
+          "state": "no_record"
         },
         "strategy_review": {
           "enabled": true,
           "threshold_pct": -29.6,
           "window_days": 252,
-          "history_days": 39,
+          "history_days": 40,
           "state": "dormant_paper"
         }
       }
     },
     "weekly_fan": {
-      "asof_date": "2026-12-24",
+      "asof_date": "2026-12-30",
       "track_start": "2026-11-02",
-      "asof_day": 38,
-      "actual_pct": -20.96,
+      "asof_day": 41,
+      "actual_pct": -23.17,
       "zone": "<p5",
-      "neutral_p50_pct": 0.59,
+      "neutral_p50_pct": 0.7,
       "note": "주 1회 갱신(완결된 주의 마지막 거래일). 위험 기술이지 판정이 아니다 — 판정은 E112/E464 일정에서만.",
       "actual": [
         {
@@ -3845,6 +3852,11 @@
           "day": 38,
           "pct": -20.96,
           "date": "2026-12-24"
+        },
+        {
+          "day": 41,
+          "pct": -23.17,
+          "date": "2026-12-30"
         }
       ],
       "bands": {
